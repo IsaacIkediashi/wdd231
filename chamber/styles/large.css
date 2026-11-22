@@ -69,10 +69,11 @@
 }
 
   .site-footer {
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 400px;
   }
+
 
 @media (min-width: 1100px) {
   .directory-grid {

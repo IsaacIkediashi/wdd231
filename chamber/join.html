@@ -29,7 +29,7 @@
 
   <link rel="stylesheet" href="styles/small.css">
   <link rel="stylesheet" href="styles/large.css">
-  
+
 
   <script src="scripts/navigation.js" defer></script>
   <script src="scripts/modals.js" defer></script>
@@ -75,23 +75,29 @@
 
       <label>
         First Name*
-        <input type="text" name="fname" autocomplete="given-name" required>
+        <input type="text" title="Put your first name" name="fname" autocomplete="given-name" required>
       </label>
 
       <label>
         Last Name*
-        <input type="text" name="lname" autocomplete="family-name" required>
+        <input type="text" title="Put your last name" name="lname" autocomplete="family-name" required>
       </label>
 
       <label>
         Organizational Title*
         <input type="text" name="organizational-title" pattern="[A-Za-z -]{7,}"
-          title="Enter at least seven letters, spaces, or hyphens." required>
+          title="Enter at least seven letters, spaces, or hyphens." autocomplete="organization-title" required>
       </label>
 
       <label>
         Email*
-        <input type="email" name="email" autocomplete="email" required>
+        <input type="email" title="Put your email" name="email" autocomplete="email" placeholder="name@example.com"
+          required>
+      </label>
+
+      <label>
+        Mobile number*:
+        <input type="tel" title="Put your phone number here" name="tel-number" autocomplete="tel" required>
       </label>
 
       <label>
@@ -106,8 +112,13 @@
       </label>
 
       <label>
+        Organization Name*
+        <input type="text" name="organization" autocomplete="organization" required>
+      </label>
+
+      <label>
         Business or Organization Description
-        <textarea title="Give a description of your business or organization" name="description" rows="5"></textarea>
+        <textarea title="Give a description of your business or organization" name="description"></textarea>
       </label>
 
       <button type="submit">Join Our Community</button>

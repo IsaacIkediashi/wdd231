@@ -19,7 +19,8 @@
 
     <script src="scripts/date.js" defer></script>
     <script src="scripts/navigation.js" defer></script>
-    <script src="scripts/course.js" defer></script>
+    <script type="module" src="scripts/course.mjs"></script>
+    <script type="module" src="scripts/modal.mjs"></script>
 
     <title>Home | Isaac Ikediashi - WDD 231</title>
 </head>
@@ -137,8 +138,9 @@
                     Completed courses
                 </p>
             </section>
-
         </div>
+
+        <dialog id="course-details"> </dialog>
     </main>
 
     <footer>
@@ -146,24 +148,18 @@
 
             <a
                 href="https://github.com/IsaacIkediashi"
-                target="_blank"
-                rel="noopener noreferrer"
                 aria-label="GitHub profile">
                 <img src="images/github.svg" alt="" width="23" height="23">
             </a>
 
             <a
                 href="https://www.linkedin.com/"
-                target="_blank"
-                rel="noopener noreferrer"
                 aria-label="LinkedIn profile">
                 <img src="images/linkedin.svg" alt="" width="23" height="23">
             </a>
 
             <a
                 href="https://www.facebook.com/"
-                target="_blank"
-                rel="noopener noreferrer"
                 aria-label="Facebook profile">
                 <img src="images/facebook.svg" alt="" width="23" height="23">
             </a>

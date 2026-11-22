@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description"
+    content="Join the Lagos Business Chamber and connect with local businesses, services, and organizations across Lagos, Nigeria.">
+  <meta name="author" content="Isaac Ikediashi">
+
+  <title>Join | Lagos Business Chamber</title>
+
+  <meta property="og:title" content="Join the Lagos Business Chamber">
+  <meta property="og:description"
+    content="Connect with businesses and organizations across Lagos, Nigeria. Explore our membership levels and join our community.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://isaacikediashi.github.io/wdd231/chamber/join.html">
+  <meta property="og:image" content="https://isaacikediashi.github.io/wdd231/chamber/images/og-image.webp">
+
+  <link rel="icon" href="../favicon.ico">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/large.css">
+  
+  
+  <script src="scripts/navigation.js" defer></script>
+  <script src="scripts/modals.js" defer></script>
+  <script src="scripts/timestamp.js" defer></script>
+</head>
+
+<body>
+
+  <header class="site-header">
+
+    <a class="brand" href="index.html">
+      <span class="brand-mark">
+        <img src="images/logo.svg" alt="Riverview Business Chamber logo" width="64" height="64">
+      </span>
+
+      <span>
+        <strong>Riverview Business Chamber</strong>
+        <small>Connecting businesses. Building Lagos.</small>
+      </span>
+    </a>
+
+    <button class="menu" aria-label="Open navigation menu" aria-expanded="false">
+    </button>
+
+    <nav class="navigation">
+      <a href="index.html">Home</a>
+      <a href="directory.html">Directory</a>
+      <a class="current" href="join.html" aria-current="page">Join</a>
+      <a href="discover.html">Discover</a>
+    </nav>
+
+  </header>
+
+  <main class="join-main">
+
+    <form method="get" action="thankyou.html">
+
+      <h1>Become a Member</h1>
+      <p class="form-intro">
+        Join our business community and discover opportunities
+        to connect, collaborate, and grow.
+      </p>
+
+      <label>
+        First Name*
+        <input type="text" name="fname" autocomplete="given-name" required>
+      </label>
+
+      <label>
+        Last Name*
+        <input type="text" name="lname" autocomplete="family-name" required>
+      </label>
+
+      <label>
+        Organizational Title*
+        <input type="text" name="organizational-title" pattern="[A-Za-z -]{7,}"
+          title="Enter at least seven letters, spaces, or hyphens." required>
+      </label>
+
+      <label>
+        Email*
+        <input type="email" name="email" autocomplete="email" required>
+      </label>
+
+      <label>
+        Membership Level*
+        <select name="membership" required>
+          <option value="" selected disabled>Select a membership level</option>
+          <option value="np">NP Membership</option>
+          <option value="bronze">Bronze Membership</option>
+          <option value="silver">Silver Membership</option>
+          <option value="gold">Gold Membership</option>
+        </select>
+      </label>
+
+      <label>
+        Business or Organization Description
+        <textarea title="Give a description of your business or organization" name="description" rows="5"></textarea>
+      </label>
+
+      <button type="submit">Join Our Community</button>
+
+      <input type="hidden" id="timestamp" name="timestamp">
+
+    </form>
+
+    <section class="membership-cards">
+
+      <h2>Our Membership Levels</h2>
+
+      <div class="membership-card">
+        <h3>NP Membership</h3>
+        <p>Perfect for nonprofit organizations.</p>
+        <a data-membership="np">Learn More</a>
+      </div>
+
+      <div class="membership-card">
+        <h3>Bronze Membership</h3>
+        <p>Start building valuable business connections.</p>
+        <a data-membership="bronze">Learn More</a>
+      </div>
+
+      <div class="membership-card">
+        <h3>Silver Membership</h3>
+        <p>Unlock more opportunities for your business.</p>
+        <a data-membership="silver">Learn More</a>
+      </div>
+
+      <div class="membership-card">
+        <h3>Gold Membership</h3>
+        <p>Enjoy premium business networking benefits.</p>
+        <a data-membership="gold">Learn More</a>
+      </div>
+
+    </section>
+
+    <dialog class="membership-details"></dialog>
+
+  </main>
+
+  <footer class="site-footer">
+
+    <div>
+      <strong>Lagos Business Chamber</strong>
+      <p>Lagos, Nigeria</p>
+    </div>
+
+    <div>
+      <p>
+        © <span id="current-year"></span>
+        Lagos Business Chamber
+      </p>
+
+      <p>
+        Last modified:
+        <span id="lastModified"></span>
+      </p>
+    </div>
+
+  </footer>
+
+</body>
+
+</html>

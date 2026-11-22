@@ -2,9 +2,11 @@
   .site-header {
     padding: 0.9rem 5%;
   }
+
   .menu {
     display: none;
   }
+
   .navigation {
     display: flex;
     position: static;
@@ -14,6 +16,7 @@
     box-shadow: none;
     background: transparent;
   }
+
   .navigation a {
     padding: 0.55rem 0.8rem;
   }
@@ -43,15 +46,53 @@
     align-items: center;
   }
 
+  .join-main {
+    padding: 3rem 5%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 150px;
+  }
+
+  .membership-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+
+  .membership-cards h2 {
+    grid-column: 1 / -1;
+  }
+
+  .membership-card {
+    margin-bottom: 0;
+  }
+}
+
   .site-footer {
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
   }
-}
 
 @media (min-width: 1100px) {
   .directory-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
+
+
+
+@media (prefers-reduced-motion: reduce) {
+  .membership-card {
+    animation: none;
+    opacity: 1;
+  }
+
+  .membership-card a,
+  .join-main form button {
+    transition: none;
+  }
+}
+
+
+

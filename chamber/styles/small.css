@@ -42,7 +42,7 @@ a {
 .brand {
   display: flex;
   align-items: center;
-  gap: .75rem;
+  gap: 0.75rem;
   text-decoration: none;
   color: var(--text-color);
 }
@@ -53,7 +53,7 @@ a {
 }
 
 .brand small {
-  font-size: .75rem;
+  font-size: 0.75rem;
   color: var(--muted-color);
 }
 
@@ -87,7 +87,7 @@ a {
 .navigation a {
   text-decoration: none;
   color: var(--text-color);
-  padding: .6rem .8rem;
+  padding: 0.6rem 0.8rem;
   border-radius: 6px;
   font-weight: 600;
 }
@@ -104,7 +104,7 @@ a {
   border-radius: 7px;
   background: var(--card-color);
   color: var(--text-color);
-  padding: .55rem .8rem;
+  padding: 0.55rem 0.8rem;
   cursor: pointer;
 }
 
@@ -156,8 +156,10 @@ a {
 
 .hero-content h1 {
   max-width: 680px;
-  font: 800 clamp(2rem, 5vw, 3.5rem) / 1.1 "Manrope", sans-serif;
-  letter-spacing: -.04em;
+  font:
+    800 clamp(2rem, 5vw, 3.5rem) / 1.1 "Manrope",
+    sans-serif;
+  letter-spacing: -0.04em;
 }
 
 .hero-content p:not(.eyebrow) {
@@ -168,8 +170,8 @@ a {
 .eyebrow {
   color: var(--accent-color);
   text-transform: uppercase;
-  letter-spacing: .12em;
-  font-size: .75rem;
+  letter-spacing: 0.12em;
+  font-size: 0.75rem;
   font-weight: 800;
 }
 
@@ -179,13 +181,15 @@ a {
 
 .button {
   display: inline-block;
-  padding: .85rem 1.35rem;
+  padding: 0.85rem 1.35rem;
   background: #bef019;
   color: #d33131;
   border-radius: 7px;
   text-decoration: none;
   font-weight: 800;
-  transition: background-color .2s ease, transform .2s ease;
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
 }
 
 .button:hover {
@@ -224,8 +228,10 @@ a {
 
 .section-heading h1,
 .section-heading h2 {
-  font: 800 1.8rem / 1.2 "Manrope", sans-serif;
-  margin: .2rem 0 .45rem;
+  font:
+    800 1.8rem / 1.2 "Manrope",
+    sans-serif;
+  margin: 0.2rem 0 0.45rem;
 }
 
 .section-heading > p:last-child {
@@ -256,7 +262,7 @@ a {
 }
 
 .event-date span {
-  font-size: .72rem;
+  font-size: 0.72rem;
   font-weight: 800;
 }
 
@@ -265,18 +271,18 @@ a {
 }
 
 .event-item p {
-  font-size: .9rem;
+  font-size: 0.9rem;
 }
 
 .event-meta {
   color: var(--muted-color);
-  margin-top: .3rem;
+  margin-top: 0.3rem;
 }
 
 .weather-current {
   display: flex;
   align-items: center;
-  gap: .75rem;
+  gap: 0.75rem;
   min-height: 105px;
 }
 
@@ -286,30 +292,32 @@ a {
 }
 
 .current-temperature {
-  font: 800 2.2rem "Manrope", sans-serif;
+  font:
+    800 2.2rem "Manrope",
+    sans-serif;
 }
 
 .forecast-heading {
-  margin: .8rem 0;
+  margin: 0.8rem 0;
   font-size: 1rem;
 }
 
 .forecast-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: .5rem;
+  gap: 0.5rem;
 }
 
 .forecast-card {
   text-align: center;
-  padding: .55rem .25rem;
+  padding: 0.55rem 0.25rem;
   border-radius: 8px;
   background: var(--background-color);
 }
 
 .forecast-card h4,
 .forecast-card p {
-  font-size: .78rem;
+  font-size: 0.78rem;
 }
 
 .forecast-card img {
@@ -322,9 +330,9 @@ a {
 }
 
 .weather-note {
-  margin-top: .8rem;
+  margin-top: 0.8rem;
   color: var(--muted-color);
-  font-size: .75rem;
+  font-size: 0.75rem;
 }
 
 .spotlights-section {
@@ -344,22 +352,24 @@ a {
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
-  gap: .5rem;
-  padding-bottom: .8rem;
+  gap: 0.5rem;
+  padding-bottom: 0.8rem;
   border-bottom: 1px solid var(--border-color);
 }
 
 .spotlight-heading h3 {
-  font: 700 1.05rem "Manrope", sans-serif;
+  font:
+    700 1.05rem "Manrope",
+    sans-serif;
 }
 
 .membership-badge {
   white-space: nowrap;
   border-radius: 20px;
-  padding: .2rem .55rem;
+  padding: 0.2rem 0.55rem;
   background: var(--badge-background);
   color: var(--badge-text-color);
-  font-size: .7rem;
+  font-size: 0.7rem;
   font-weight: 800;
 }
 
@@ -367,7 +377,7 @@ a {
   display: flex;
   align-items: center;
   gap: 1rem;
-  padding-top: .9rem;
+  padding-top: 0.9rem;
 }
 
 .spotlight-body img {
@@ -379,7 +389,7 @@ a {
 .spotlight-details p,
 .spotlight-details a {
   display: block;
-  font-size: .85rem;
+  font-size: 0.85rem;
   overflow-wrap: anywhere;
 }
 
@@ -391,7 +401,7 @@ a {
 .directory-controls {
   display: flex;
   justify-content: center;
-  gap: .6rem;
+  gap: 0.6rem;
   margin: 1.25rem 0;
 }
 
@@ -413,17 +423,19 @@ a {
 
 .business-heading {
   text-align: center;
-  padding-bottom: .8rem;
+  padding-bottom: 0.8rem;
   border-bottom: 1px solid var(--border-color);
 }
 
 .business-heading h2 {
-  font: 700 1.1rem "Manrope", sans-serif;
+  font:
+    700 1.1rem "Manrope",
+    sans-serif;
 }
 
 .business-heading p {
   color: var(--muted-color);
-  font-size: .85rem;
+  font-size: 0.85rem;
 }
 
 .business-details {
@@ -440,9 +452,9 @@ a {
 }
 
 .business-info p {
-  font-size: .85rem;
+  font-size: 0.85rem;
   overflow-wrap: anywhere;
-  margin: .2rem 0;
+  margin: 0.2rem 0;
 }
 
 .directory-list {
@@ -471,6 +483,349 @@ a {
   color: #ffff;
 }
 
+
+/* Tried neumorphism on my form */
+
+.join-main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #e8edf5;
+  padding: 2rem 5%;
+  color: #1e3046;
+}
+
+form {
+  width: 90%;
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 2.5rem;
+  border-radius: 24px;
+  background-color: #e8edf5;
+  box-shadow: 10px 10px 25px #c5cedb, -10px -10px 25px #ffffff;
+  font-family: "Manrope", sans-serif;
+}
+
+form h1 {
+  text-align: center;
+  color: #174ea6;
+  margin-bottom: 1rem;
+}
+
+.form-intro {
+  text-align: center;
+  color: #53647a;
+  line-height: 1.6;
+}
+
+.join-main form label {
+  display: block;
+  font-weight: 700;
+  margin-top: 1.5rem;
+}
+
+ form input,
+ form select,
+ form textarea {
+  display: block;
+  width: 100%;
+  margin-top: 10px;
+  padding: 1rem;
+  border: none;
+  border-radius: 12px;
+  background-color: #e8edf5;
+  color: #1e3046;
+  font-family: "DM Sans", sans-serif;
+  font-size: 1rem;
+  box-shadow: inset 5px 5px 10px #c5cedb, inset -5px -5px 10px #ffffff;
+}
+
+.join-main form input {
+  height: 48px;
+}
+
+.join-main form select {
+  cursor: pointer;
+}
+
+.join-main form textarea {
+  min-height: 130px;
+}
+
+.join-main form input:focus,
+.join-main form select:focus,
+.join-main form textarea:focus {
+  outline: 2px solid #174ea6;
+}
+
+.join-main form button {
+  width: 100%;
+  margin-top: 2rem;
+  padding: 1rem;
+  border: none;
+  border-radius: 14px;
+  background-color: #e8edf5;
+  color: #174ea6;
+  font-family: "Manrope", sans-serif;
+  font-size: 1.1rem;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 6px 6px 12px #c5cedb, -6px -6px 12px #ffffff;
+  transition: 0.25s;
+}
+
+.join-main form button:hover {
+  background-color: #174ea6;
+  color: #ffffff;
+}
+
+.join-main form button:active {
+  box-shadow: inset 4px 4px 8px #c5cedb, inset -4px -4px 8px #ffffff;
+}
+
+.membership-cards {
+  width: 100%;
+  max-width: 1100px;
+  margin: 2rem auto;
+  text-align: center;
+}
+
+.membership-cards h2 {
+  margin-bottom: 2rem;
+  color: #174ea6;
+  font-family: "Manrope", sans-serif;
+}
+
+.membership-card {
+  padding: 2.5rem;
+  margin-bottom: 2rem;
+  border-radius: 20px;
+  background-color: #e8edf5;
+  box-shadow: 8px 8px 18px #c5cedb, -8px -8px 18px #ffffff;
+  opacity: 0;
+  animation: slideIn 0.8s ease forwards;
+}
+
+
+
+.membership-card h3 {
+  margin-bottom: 1rem;
+  color: #174ea6;
+  font-family: "Manrope", sans-serif;
+}
+
+.membership-card p {
+  color: #53647a;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.membership-card a {
+  padding: 0.8rem 1.5rem;
+  border-radius: 12px;
+  background-color: #e8edf5;
+  color: #174ea6;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 5px 5px 10px #c5cedb, -5px -5px 10px #ffffff;
+  transition: 0.25s;
+}
+
+.membership-card a:hover {
+  color: #ffffff;
+  background-color: #174ea6;
+  transform: translateY(-3px);
+}
+
+.membership-details {
+  position: relative;
+  width: 90%;
+  max-width: 500px;
+  padding: 2rem;
+  border: none;
+  border-radius: 20px;
+  background-color: #e8edf5;
+  color: #1e3046;
+  margin: 1rem auto;
+  box-shadow: 10px 10px 25px #c5cedb, -10px -10px 25px #ffffff;
+}
+
+.membership-details button{
+  position: absolute;
+  top: 35px;
+  right: 30px;
+  font-size: 1.2rem;
+}
+
+
+.membership-details p{
+  margin-top: 30px;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+
+
+/* My basic own */
+
+/* .join-main{
+  display: flex;
+  flex-direction: column;
+}
+
+form{
+  max-width: 90vw;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgb(20 45 80 / 10%);
+  font-family: "Manrope", sans-serif;
+  margin: 2rem auto 1rem;
+  padding: 40px 5%;
+}
+
+input{
+  padding-left: 12px;
+  font-size: .95rem;
+}
+
+input, label, select{
+  display: block;
+  font-weight: 700;
+}
+
+label{
+  padding-top: 40px;
+}
+
+select, textarea{
+  border-radius: 10px;
+  margin-top: 10px;
+  padding: 1.3rem;
+}
+
+ select{
+  width: 100%;
+  font-weight: 600;
+  font-size: 1rem;
+ }
+
+textarea{
+  width: 100%;
+  margin-bottom: 40px;
+  font-size: 1rem;
+}
+
+input{
+  height: 48px;
+  border: 1px solid var(--border-color);
+  border-radius: 18px;
+  width: 100%;
+}
+
+
+form button{
+  width: 100%;
+  padding: 1rem;
+  border-radius: 18px;
+  border: 1px solid var(--border-color);
+  font-size: 1.2rem;
+}
+
+.membership-card h2{
+ margin-bottom: 20px;
+}
+
+.membership-cards{
+  margin: 2.5rem auto 1rem;
+  text-align: center;
+}
+
+.membership-cards h1{
+ margin-bottom: 30px;
+}
+
+.membership-card {
+  opacity: 0;
+  animation: slideIn 0.8s ease forwards;
+  padding: 4rem;
+  color: #ffff;
+  background-color: rgb(129, 154, 247, 0.95);
+  border-top-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+  margin-bottom: 2.5rem;
+
+  & a{
+    text-decoration: none;
+    color: #ffff;
+    transition: font-size 0.25s ease-in-out;
+  }
+
+  a:hover{
+    color:#daff5f;
+    font-size: 1.2rem;
+  }
+} */
+
+
+.membership-card:nth-child(1) {
+  animation-delay: 0.2s;
+}
+
+.membership-card:nth-child(2) {
+  animation-delay: 0.4s;
+}
+
+.membership-card:nth-child(3) {
+  animation-delay: 0.6s;
+}
+
+.membership-card:nth-child(4) {
+  animation-delay: 0.8s;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.thankyou {
+  margin: 2rem auto;
+  border-radius: 14px;
+  max-width: 95vw;
+  box-shadow: 0 8px 24px rgb(20 45 80 / 8%);
+  line-height: 2.1;
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+.application-details{
+  margin-top: 20px;
+}
+
+.thankyou, .application-details{
+ text-align: center;
+}
+
+
+
 .site-footer {
   display: flex;
   flex-direction: column;
@@ -481,7 +836,5 @@ a {
 }
 
 .site-footer p {
-  font-size: .85rem;
+  font-size: 0.85rem;
 }
-
-

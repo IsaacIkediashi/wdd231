@@ -68,12 +68,6 @@
   }
 }
 
-  .site-footer {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 640px;
-  }
-
 
 @media (min-width: 1100px) {
   .directory-grid {

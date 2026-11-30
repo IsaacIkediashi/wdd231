@@ -1,93 +1,12 @@
-@media (min-width: 760px) {
-  .site-header {
-    padding: 0.9rem 5%;
-  }
-
-  .menu {
-    display: none;
-  }
-
-  .navigation {
-    display: flex;
-    position: static;
-    flex-direction: row;
-    align-items: center;
-    padding: 0;
-    box-shadow: none;
-    background: transparent;
-  }
-
-  .navigation a {
-    padding: 0.55rem 0.8rem;
-  }
-
-  .hero {
-    margin-top: 1.75rem;
-  }
-
-  .hero-content {
-    padding-left: 8%;
-  }
-
-  .home-grid {
-    grid-template-columns: 1.1fr 0.9fr;
-    align-items: stretch;
-  }
-
-  .spotlights-grid {
-    grid-template-columns: repeat(3, 1fr);
-  }
-  .directory-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .directory-list .business-card {
-    grid-template-columns: 1fr 1.4fr;
-    align-items: center;
-  }
-
-  .join-main {
-    padding: 3rem 5%;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 150px;
-  }
-
-  .membership-cards {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 2rem;
-  }
-
-  .membership-cards h2 {
-    grid-column: 1 / -1;
-  }
-
-  .membership-card {
-    margin-bottom: 0;
-  }
-}
-
-
-@media (min-width: 1100px) {
+@media (min-width: 1025px) {
   .directory-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
-}
 
+  .cards-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
 
-
-@media (prefers-reduced-motion: reduce) {
-  .membership-card {
-    animation: none;
-    opacity: 1;
-  }
-
-  .membership-card a,
-  .join-main form button {
-    transition: none;
   }
 }
-
-
-

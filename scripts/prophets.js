@@ -20,9 +20,6 @@ async function getProphetsData(){
 getProphetsData();
 
 const displayProphets = (prophetsData) => {
-
- 
-
  prophetsData.forEach(prophet => {
   const card = document.createElement("section");
   card.classList.add("prophet");

@@ -28,6 +28,7 @@
     rel="stylesheet">
 
   <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/medium.css">
   <link rel="stylesheet" href="styles/large.css">
 
 
@@ -97,10 +98,9 @@
 
       <label>
         Mobile number*:
-        <input type="tel" title="Put your phone number here" name="tel-number" autocomplete="tel" required>
+        <input type="tel" title="Put your phone number here" name="tel-number" pattern = "^\+?\d{1,4}?\s?(\(?\d{3}\)?\s?-?\s?\d{3}\s?-?\s?\d{4})$" autocomplete="tel" required>
       </label>
-
-      <label>
+      <label>                                                                           
         Membership Level*
         <select name="membership" required>
           <option value="" selected disabled>Select a membership level</option>

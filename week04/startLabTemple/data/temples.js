@@ -1,6 +1,5 @@
-//https://content.churchofjesuschrist.org/templesldsorg/bc/Temples/photo-galleries/
-
-temples = [
+export const url = "https://content.churchofjesuschrist.org/templesldsorg/bc/Temples/photo-galleries/";
+export const temples = [
     {
         "number": "1",
         "name": "St. George Utah Temple",
@@ -210,6 +209,13 @@ temples = [
         "dedicated": "October, 1984",
         "person": "Gordon B. Hinckley",
         "path": "dallas-texas/400x250/dallas-temple-lds-1048888-wallpaper.jpg"
-    }
+    },
+    {
+        "number" : "31",
+        "name": "Aba Nigeria Temple",
+        "dedicated": "August, 2005",
+        "person": "Gordon B. Hinckley",
+        "path": "aba-nigeria/320x200/aba-nigeria-temple-lds-1636397-wallpaper.jpg"
+    } 
 ]
 

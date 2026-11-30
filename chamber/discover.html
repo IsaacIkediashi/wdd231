@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Discover local businesses, upcoming events, and business opportunities with the Lagos Business Chamber.">
+  <meta name="author" content="Lagos Business Chamber">
+  <meta property="og:title" content="Riverview Chamber of Commerce">
+  <meta property="og:description" content="Discover and connect with businesses across Lagos, Nigeria.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://isaacikediashi.github.io/wdd231/chamber/index.html">
+  <meta property="og:image" content="https://isaacikediashi.github.io/wdd231/chamber/images/og-image.webp">
+  <title>Discover | Riverview Business Chamber</title>
+  <link rel="icon" href="../favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/medium.css">
+  <link rel="stylesheet" href="styles/large.css">
+
+  <script src="scripts/navigation.js" defer></script>
+  <script src="scripts/discover.js" type="module"></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <span class="brand-mark"><img src="images/logo.svg" alt="Our company Logo" width="64" height="64"></span>
+      <span><strong>Riverview Business Chamber</strong><small>Connecting businesses. Building Lagos.</small></span>
+    </a>
+    <button class="menu" type="button" aria-label="Open navigation menu" aria-expanded="false"></button>
+    <nav class="navigation">
+      <a class="current" href="index.html">Home</a>
+      <a href="directory.html">Directory</a>
+      <a href="join.html">Join</a>
+      <a href="discover.html" aria-current="page">Discover</a>
+    </nav>
+  </header>
+
+  <main>
+    <dialog id="visit-message" popover>
+    </dialog>
+    <div class="cards-container"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div><strong>Lagos Business Chamber</strong>
+      <p>Lagos, Nigeria</p>
+      <p>Replace this line with the chamber's verified email and phone number.</p>
+    </div>
+    <div>
+      <p>© <span id="current-year"></span> Lagos Business Chamber</p>
+      <p>Last modified: <span id="lastModified"></span></p>
+    </div>
+  </footer>
+</body>
+
+</html>

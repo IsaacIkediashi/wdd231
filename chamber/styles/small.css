@@ -197,9 +197,9 @@ a {
 
 .home-grid,
 .spotlights-section,
-.page-main {
+main {
   width: min(92%, 1200px);
-  margin: 0 auto 2.5rem;
+  margin: 3.2rem auto 4rem;
 }
 
 .home-grid {
@@ -809,6 +809,46 @@ form button{
   }
 }
 
+.cards-container .card{
+  display: grid;
+  grid-template-areas: 
+  "name"
+  "photograph"
+  "description"
+  "location"
+  "button";
+  box-shadow: 0 0 12px rgb(0 35 27 / 20%);
+  border-radius: 8px;
+  margin-bottom: 40px;
+  padding: 1.2rem;
+}
+
+
+.cards-container .card img{
+  width: 300px;
+  height: 200px;
+}
+
+.card h2{
+  grid-area: name;
+}
+
+.card figure{
+  grid-area: photograph;
+}
+
+.card p{
+  grid-area: description;
+}
+
+.card address{
+  grid-area: location;
+}
+
+.card button{
+  grid-area: button;
+}
+
 .thankyou {
   margin: 2rem auto;
   border-radius: 14px;
@@ -826,6 +866,40 @@ form button{
 .thankyou,
 .application-details {
   text-align: center;
+}
+
+#visit-message{
+  border: .1rem solid rgb(0 35 27 / 62%);
+  border-radius: 20px;
+  font-family: "DM sans", sans-serif;
+  padding: 2rem;
+  margin: 1rem auto;
+  background: #FAFEFE;
+  position: relative;
+  overflow: visible;
+}
+
+.close-btn{
+  position: absolute;
+  top: -15px;
+  right: 15px;
+  border: 1px solid rgb(0 35 27 / 88%);
+  border-radius: 50%;
+  height: 35px;
+  width: 35px;
+  font-size: 1.1rem;
+}
+
+.card button{
+  width: clamp(8rem, 55%, 10.4rem);
+  height: 48px;
+  padding: 1rem;
+  border-radius: 18px;
+  border: 1px solid var(--border-color);
+  font-size: 1.1rem;
+  background: #6464C2;
+  color: #ffff;
+  margin-top: 10px;
 }
 
 .site-footer {

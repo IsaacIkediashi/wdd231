@@ -61,9 +61,7 @@ function displayMembershipLevels(membership) {
  `;
 
   membershipDetails.showModal();
-  membershipDetails
-    .querySelector("#close-modal")
-    .addEventListener("click", () => {
+  membershipDetails.querySelector("#close-modal").addEventListener("click", () => {
   membershipDetails.close();
 });
 }

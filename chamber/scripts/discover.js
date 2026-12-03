@@ -39,7 +39,7 @@ function displayCards(object){
  card.classList.add("card");
 
 
- card.innerHTML = `<h2>${object.name}</h2>
+ card.innerHTML = `<h1>${object.name}</h1>
  <figure>
  <img src="images/${object.photo_link}" alt="">
  </figure>

@@ -626,6 +626,7 @@ form textarea {
 }
 
 .membership-card a {
+  white-space: nowrap;
   padding: 0.8rem 1.5rem;
   border-radius: 12px;
   background-color: #e8edf5;
@@ -847,6 +848,15 @@ form button{
 
 .card button{
   grid-area: button;
+  width: clamp(8rem, 55%, 10.4rem);
+  height: 48px;
+  padding: 1rem .75rem;
+  border-radius: 18px;
+  border: 1px solid var(--border-color);
+  font-size: 1.1rem;
+  background: #6464C2;
+  color: #ffff;
+  margin-top: 10px;
 }
 
 .thankyou {
@@ -888,18 +898,6 @@ form button{
   height: 35px;
   width: 35px;
   font-size: 1.1rem;
-}
-
-.card button{
-  width: clamp(8rem, 55%, 10.4rem);
-  height: 48px;
-  padding: 1rem;
-  border-radius: 18px;
-  border: 1px solid var(--border-color);
-  font-size: 1.1rem;
-  background: #6464C2;
-  color: #ffff;
-  margin-top: 10px;
 }
 
 .site-footer {

@@ -58,8 +58,6 @@ a {
 }
 
 .brand-mark {
-  display: grid;
-  place-items: center;
   width: 48px;
   height: 48px;
   border-radius: 12px;
@@ -825,10 +823,16 @@ form button{
 }
 
 
-.cards-container .card img{
+.card img{
   width: 300px;
   height: 200px;
 }
+
+
+.card img:hover{
+  transform: scale(1.5);
+}
+
 
 .card h2{
   grid-area: name;

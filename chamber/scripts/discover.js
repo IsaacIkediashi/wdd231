@@ -23,13 +23,26 @@ if (lastVisit == null){
  if(timeDifference < msToDays){
   visitMessage.querySelector("h2").textContent = "Back so soon! Awesome!";
  }else{
-  daysBetweenVisits = Math.floor((date - Number(lastVisit)) / msToDays);
+  daysBetweenVisits = Math.floor(timeDifference / msToDays);
   visitMessage.querySelector("h2").textContent = `You last visited ${daysBetweenVisits} ${daysBetweenVisits == 1? "day" : "days"} ago.`;
  }
 }
 
 localStorage.setItem("lastVisit", date);
 visitMessage.showPopover();
+
+
+const visits = localStorage.getItem("visits-ls") ?? 0;
+const today = new Date();
+const options = {weekday: short, month: long, day: numeric}
+ 
+const formattedDay = new Intl.DateTimeFormat("en-NG", options).format(today)
+
+visits++;
+
+localStorage.setItem("visits-ls", `${visits}  recent visit: ${String(formattedDay)}`);
+
+
 
 
 const cardsContainer = document.querySelector(".cards-container");
@@ -41,7 +54,7 @@ function displayCards(object){
 
  card.innerHTML = `<h1>${object.name}</h1>
  <figure>
- <img src="images/${object.photo_link}" alt="">
+ <img src="images/${object.photo_link}" alt="Explore our attraction" loading="lazy">
  </figure>
  <address>${object.address}</address>
  <p>${object.description}</p>

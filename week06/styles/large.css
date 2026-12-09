@@ -1,0 +1,62 @@
+@media screen and (min-width: 751px) {
+  .navigation {
+    display: flex;
+    width: 100%;
+  }
+
+  .navigation li {
+    flex: 1 1 auto;
+  }
+
+  li a{
+    border-radius: 20px;
+  }
+
+  header {
+    display: grid;
+    grid-template-columns: 64px auto 1fr;
+  }
+
+  header nav {
+    display: flex;
+    padding: 10px 60px;
+    justify-content: center;
+
+    align-items: center;
+  }
+
+  .join {
+    display: none;
+  }
+
+  .menu {
+    display: none;
+  }
+
+  .hero-content {
+    gap: 80px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  header nav {
+    gap: 100px;
+  }
+
+  .join {
+    display: flex;
+    white-space: nowrap;
+    gap: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .testimonials div {
+    animation: none;
+    opacity: 1;
+  }
+
+  .testimonials div:hover, #button{
+    transition: none;
+  }
+}

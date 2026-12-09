@@ -503,3 +503,14 @@ footer p {
 footer span {
   color: var(--teal);
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .testimonials div {
+    animation: none;
+    opacity: 1;
+  }
+
+  li a, .hero a, .testimonials div:hover, input, #button, .company-grid > div{
+    transition: none;
+  }
+}

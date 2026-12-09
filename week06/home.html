@@ -4,10 +4,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Manage customer relationships, organize contacts, track sales, and grow your business with NexusCRM, an all-in-one CRM solution.">
+  <meta name="description"
+    content="Manage customer relationships, organize contacts, track sales, and grow your business with NexusCRM, an all-in-one CRM solution.">
   <meta name="author" content="Isaac Ikediashi">
   <meta property="og:title" content="Nexus CRM">
-  <meta property="og:description" content="Simplify customer management with NexusCRM. Organize contacts, manage companies, track sales pipelines, and build stronger business relationships.">
+  <meta property="og:description"
+    content="Simplify customer management with NexusCRM. Organize contacts, manage companies, track sales pipelines, and build stronger business relationships.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://isaacikediashi.github.io/wdd231/week06/home.html">
   <meta property="og:image" content="https://isaacikediashi.github.io/wdd231/week06/images/og-image.webp">
@@ -25,8 +27,8 @@
   <script src="scripts/date.js" defer></script>
   <script src="scripts/navigation.js" defer></script>
   <script src="scripts/home.js" defer></script>
-   <script src="scripts/thankyou.js" defer></script>
-  
+  <script src="scripts/thankyou.js" defer></script>
+
   <title>Nexus CRM</title>
 </head>
 
@@ -51,6 +53,19 @@
   </header>
   <main>
 
+    <div class="page-loader" id="page-loader">
+      <div class="loader-content">
+        <h2>NexusCRM</h2>
+
+        <div class="loader-dots">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <p>Loading your experience...</p>
+      </div>
+    </div>
     <dialog id="visit-message" popover>
     </dialog>
 

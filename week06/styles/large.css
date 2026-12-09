@@ -50,13 +50,4 @@
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .testimonials div {
-    animation: none;
-    opacity: 1;
-  }
 
-  .testimonials div:hover, #button{
-    transition: none;
-  }
-}

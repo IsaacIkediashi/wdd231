@@ -4,8 +4,8 @@ const allInputs = document.querySelectorAll("input");
 const inputs = [...allInputs];
 
 inputs.forEach(input => {
- input.addEventListener("input", () =>{
-  if(input.checkValidity()) displayMessage();
+ input.addEventListener("invalid", () =>{
+  displayMessage();
  })
 })
 

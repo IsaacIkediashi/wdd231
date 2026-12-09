@@ -319,15 +319,15 @@ h2 {
   animation: slideIn 0.8s ease forwards;
 }
 
-@keyframes slideIn{
- from{
+@keyframes slideIn {
+  from {
     transform: translateY(30px);
-  opacity: 0;
- }
- to{
+    opacity: 0;
+  }
+  to {
     transform: translateY(0px);
-  opacity: 1;
- }
+    opacity: 1;
+  }
 }
 
 .testimonials div > img {
@@ -339,8 +339,6 @@ h2 {
   display: grid;
   grid-area: role;
 }
-
-
 
 .company-grid div:hover {
   transform: translateY(-5px);
@@ -384,7 +382,7 @@ label {
 }
 
 input {
-  border: 1px solid #DFE6E8;
+  border: 1px solid #dfe6e8;
   width: 100%;
   margin-top: 10px;
   padding: 1rem;
@@ -397,7 +395,7 @@ input {
 }
 
 input:focus {
- outline: none;
+  outline: none;
   border-color: var(--blue);
   box-shadow: 0 0 0 3px rgb(23 78 166 / 12%);
 }
@@ -420,19 +418,18 @@ input:focus {
   background-color: var(--second-blue);
 }
 
-
-#visit-message{
-  border: .1rem solid rgb(0 35 27 / 62%);
+#visit-message {
+  border: 0.1rem solid rgb(0 35 27 / 62%);
   border-radius: 20px;
   font-family: "DM sans", sans-serif;
   padding: 2rem;
   margin: 1rem auto;
-  background: #FAFEFE;
+  background: #fafefe;
   position: relative;
   overflow: visible;
 }
 
-.close-btn{
+.close-btn {
   position: absolute;
   top: -15px;
   right: 15px;
@@ -510,7 +507,12 @@ footer span {
     opacity: 1;
   }
 
-  li a, .hero a, .testimonials div:hover, input, #button, .company-grid > div{
+  li a,
+  .hero a,
+  .testimonials div:hover,
+  input,
+  #button,
+  .company-grid > div {
     transition: none;
   }
 }

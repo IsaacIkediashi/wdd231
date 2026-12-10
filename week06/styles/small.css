@@ -199,7 +199,7 @@ h2 {
   padding-left: 20px;
   display: grid;
   grid-template-columns: 1fr;
-  gap:20px;
+  gap: 20px;
 }
 
 a {
@@ -511,11 +511,12 @@ footer span {
   inset: 0;
   z-index: 999;
   background: var(--cream);
-  transition: opacity 0.4s ease, visibility 0.4s ease;
-
+  transition:
+    opacity 0.4s ease,
+    visibility 0.4s ease;
 }
 
-.loader{
+.loader {
   position: absolute;
   top: 35%;
   left: 50%;
@@ -529,15 +530,15 @@ footer span {
   font-size: 2rem;
 }
 
-.loader p{
+.loader p {
   font-size: 0.9rem;
   margin-top: 8px;
   text-align: center;
 }
 
-.loader-dots{
- display: flex;
- gap: 10px;
+.loader-dots {
+  display: flex;
+  gap: 10px;
 }
 
 .loader-dots span {
@@ -563,7 +564,8 @@ footer span {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .testimonials div, .loader-dots span{
+  .testimonials div,
+  .loader-dots span {
     animation: none;
     opacity: 1;
   }
@@ -573,7 +575,8 @@ footer span {
   .testimonials div:hover,
   input,
   #button,
-  .company-grid > div, .page-loader {
+  .company-grid > div,
+  .page-loader {
     transition: none;
   }
 }

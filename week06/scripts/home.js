@@ -1,3 +1,4 @@
+const numberOfVisits = localStorage.getItem("visits") ?? 0;
 const visitMessage = document.querySelector("#visit-message");
 
 visitMessage.innerHTML = `
@@ -24,6 +25,11 @@ if (lastVisit == null) {
 }
 
 localStorage.setItem("last-visit", date);
+
+
+numberOfVisits++;
+
+localStorage.setItem("visits", numberOfVisits);
 
 
 const loader = document.querySelector(".page-loader");

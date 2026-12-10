@@ -29,6 +29,10 @@
     display: none;
   }
 
+  #promotion{
+    gap: 40px;
+  }
+
   .menu {
     display: none;
   }

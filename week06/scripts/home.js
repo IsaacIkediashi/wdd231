@@ -38,7 +38,7 @@ window.addEventListener("load", () => {
   setTimeout(() => {
    loader.classList.add("hide");
    visitMessage.showPopover();
-  }, 2500); 
+  }, 1700); 
 });
 
 

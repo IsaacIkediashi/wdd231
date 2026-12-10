@@ -504,7 +504,6 @@ footer span {
 .loader.hide {
   opacity: 0;
   visibility: hidden;
-  display: none;
 }
 
 .loader {
@@ -513,18 +512,19 @@ footer span {
   justify-content: center;
   align-items: center;
   gap: 30px;
-   position: absolute;
+   position: fixed;
   inset: 0;
   transition: opacity 0.3s ease visibility 0.3s ease;
-
+  
 }
 
 .loader h2 {
   font-size: 2rem;
 }
 
-.loader-dots {
-  animation: bounce 0.6s infinite alternate;
+.loader-dots p{
+  font-size: 0.9rem;
+  margin-top: 1.5rem;
 }
 
 .loader-dots span {
@@ -532,6 +532,7 @@ footer span {
   height: 12px;
   background: var(--second-blue);
   border-radius: 50%;
+  animation: bounce 0.6s infinite alternate;
 }
 
 .loader-dots span:nth-child(2) {
@@ -549,7 +550,7 @@ footer span {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .testimonials div, .loader-dots{
+  .testimonials div, .loader-dots span{
     animation: none;
     opacity: 1;
   }

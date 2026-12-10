@@ -26,12 +26,23 @@
 
   <script src="scripts/date.js" defer></script>
   <script src="scripts/navigation.js" defer></script>
+  <script src="scripts/loader.js" defer></script>
   <script src="scripts/home.js" defer></script>
 
   <title>Nexus CRM</title>
 </head>
 
 <body>
+    <div class="loader">
+      <h2>Nexus CRM</h2>
+      <div class="loader-dots">
+        <span></span>
+        <span></span>
+        <span></span>
+
+        <p>Loading your experience...</p>
+      </div>
+  </div>
   <header>
     <img src="images/logo.webp" width="64" height="64">
     <p>Nexus<span>CRM</span></p>
@@ -54,8 +65,10 @@
     <dialog id="visit-message" popover>
     </dialog>
 
+
+
     <section class="hero">
-      <img src="images/hero.webp">
+      <img src="images/hero.webp" alt="Company role illustration" width="1672" height="941" loading="lazy">
       <div class="hero-content">
         <p class="eyebrow">Smarter Business. Stronger Relationships.</p>
         <div id="promotion">
@@ -74,25 +87,25 @@
       <h2>Everything You Need to Succeed</h2>
       <div class="company-grid">
         <div>
-          <img src="images/contacts.svg" width="64" height="64">
+          <img src="images/contacts.svg" width="64" height="64" loading="lazy">
           <h3>Contacts</h3>
           <p>Store and manage your customer information</p>
           <a>Learn More</a>
         </div>
         <div>
-          <img src="images/companies.svg" width="64" height="64">
+          <img src="images/companies.svg" width="64" height="64" loading="lazy">
           <h3>Companies</h3>
           <p>Organize businesses and account.</p>
           <a>Learn More</a>
         </div>
         <div>
-          <img src="images/sales-pipeline.svg" width="64" height="64">
+          <img src="images/sales-pipeline.svg" width="64" height="64" loading="lazy">
           <h3>Sales Pipeline</h3>
           <p>Track deals from lead to close.</p>
           <a>Learn More</a>
         </div>
         <div>
-          <img src="images/tasks.svg" width="64" height="64">
+          <img src="images/tasks.svg" width="64" height="64" loading="lazy">
           <h3>Tasks</h3>
           <p>Keep up with important activities</p>
           <a>Learn More</a>
@@ -104,24 +117,24 @@
       <h2>What Our Users Say</h2>
 
       <div class="testimonials">
-        <div><img src="images/testimonial_one.webp" width="65" height="71">
+        <div><img src="images/testimonial_one.webp" width="65" height="71" loading="lazy">
           <span><strong>Kimberly Tom</strong>
             <small>CEO, TechNova</small></span>
           <p>"Nexus CRM has completely transformed the way we manage our clients."</p>
-          <figure id="rating"><img src="images/rating.svg" width="100" height="100"></figure>
+          <figure id="rating"><img src="images/rating.svg" width="100" height="100" loading="lazy"></figure>
         </div>
-        <div><img src="images/testimonial_two.webp" width="65" height="71">
+        <div><img src="images/testimonial_two.webp" width="65" height="71" loading="lazy">
           <span><strong>Matthew Harry</strong>
             <small>Sales Manager</small></span>
           <p>"Powerful, easy to use, and incredibly reliable!"</p>
-          <figure id="rating"><img src="images/rating.svg" width="100" height="100"></figure>
+          <figure id="rating"><img src="images/rating.svg" width="100" height="100" loading="lazy"></figure>
         </div>
         <div>
-          <img src="images/testimonial_three.webp" width="65" height="71">
+          <img src="images/testimonial_three.webp" width="65" height="71" loading="lazy">
           <span><strong>Johnson Smith</strong>
             <small>Business Owner</small></span>
           <p>"The best CRM solution for growing businesses."</p>
-          <figure id="rating"><img src="images/rating.svg" width="100" height="100"></figure>
+          <figure id="rating"><img src="images/rating.svg" width="100" height="100" loading="lazy"></figure>
         </div>
       </div>
     </section>
@@ -131,7 +144,7 @@
   <footer>
     <div class="footer-div">
       <div class="logo">
-        <img src="images/logo.webp" width="64" height="64">
+        <img src="images/logo.webp" width="64" height="64" loading="lazy">
         <div class="logo-description">
           <p>Nexus<span>CRM</span></p>
           <small>Build. Manage. Grow.</small>

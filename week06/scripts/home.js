@@ -1,4 +1,4 @@
-const numberOfVisits = localStorage.getItem("visits") ?? 0;
+let numberOfVisits = localStorage.getItem("visits") ?? 0;
 const visitMessage = document.querySelector("#visit-message");
 
 visitMessage.innerHTML = `

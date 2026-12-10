@@ -1,5 +1,3 @@
-
-
 const visitMessage = document.querySelector("#visit-message");
 
 visitMessage.innerHTML = `
@@ -27,4 +25,15 @@ if (lastVisit == null) {
 
 localStorage.setItem("last-visit", date);
 
-visitMessage.showPopover();
+
+const loader = document.querySelector(".page-loader");
+
+window.addEventListener("load", () => {
+  setTimeout(() => {
+   loader.classList.add("hide");
+   visitMessage.showPopover();
+  }, 3000); 
+});
+
+
+

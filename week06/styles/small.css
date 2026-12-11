@@ -105,7 +105,7 @@ nav.show ul {
   box-shadow: 0 12px 32px rgb(18 59 117 / 9%);
 }
 
-ul li {
+.navigation li {
   list-style: none;
 }
 
@@ -292,6 +292,11 @@ h2 {
   grid-area: link;
   color: var(--teal);
   font-weight: 600;
+  cursor: pointer;
+}
+
+.company-grid a:hover {
+  color: var(--gold);
 }
 
 .testimonials {
@@ -555,6 +560,45 @@ footer span {
 
 .loader-dots span:nth-child(3) {
   animation-delay: 0.4s;
+}
+
+.actions {
+  width: min(90%, 550px);
+  margin: 1rem auto;
+  border-radius: 20px;
+  color: var(--text);
+  padding: 2rem;
+  border: none;
+  box-shadow: 0 15px 40px rgba(18, 59, 117, 0.15);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  appearance: none;
+}
+
+.actions p {
+  margin-bottom: 1rem;
+}
+
+.actions li {
+  margin-bottom: 5px;
+}
+.actions li::marker {
+  color: var(--teal);
+}
+
+.actions h2 {
+  margin-top: 2.2rem;
+}
+
+.actions #close-btn {
+  position: absolute;
+  cursor: pointer;
+  top: 20px;
+  right: 20px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid var(--muted);
 }
 
 @keyframes bounce {

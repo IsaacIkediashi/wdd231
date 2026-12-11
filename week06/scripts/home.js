@@ -1,3 +1,5 @@
+import { actionContent } from "./action.mjs";
+
 let numberOfVisits = localStorage.getItem("visits") ?? 0;
 const visitMessage = document.querySelector("#visit-message");
 
@@ -40,6 +42,37 @@ window.addEventListener("load", () => {
    visitMessage.showPopover();
   }, 1700); 
 });
+
+
+const actions = document.querySelector(".actions");
+
+const cardContainer = document.querySelector(".company-grid");
+
+cardContainer.addEventListener("click", (e) => {
+ const link = e.target.closest("a");
+
+ if(!link) return;
+
+ const actionCard = link.closest(".company-grid div");
+
+ displayActionModal(actionCard);
+})
+
+
+function displayActionModal(card){
+  const action = card.querySelector("h3").textContent;
+
+  actions.innerHTML = `
+  <h1>${action}</h1>
+  <button id="close-btn" aria-label="Close this Pop up">❌</button>
+  ${actionContent[action.toLowerCase().trim()]}
+  `;
+
+  actions.showModal();
+  actions.querySelector("#close-btn").addEventListener("click", () => {
+    actions.close();
+  })
+}
 
 
 

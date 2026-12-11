@@ -28,38 +28,34 @@ if (lastVisit == null) {
 
 localStorage.setItem("last-visit", date);
 
-
 numberOfVisits++;
 
 localStorage.setItem("visits", numberOfVisits);
-
 
 const loader = document.querySelector(".page-loader");
 
 window.addEventListener("load", () => {
   setTimeout(() => {
-   loader.classList.add("hide");
-   visitMessage.showPopover();
-  }, 1700); 
+    loader.classList.add("hide");
+    visitMessage.showPopover();
+  }, 1700);
 });
-
 
 const actions = document.querySelector(".actions");
 
 const cardContainer = document.querySelector(".company-grid");
 
 cardContainer.addEventListener("click", (e) => {
- const link = e.target.closest("a");
+  const link = e.target.closest("a");
 
- if(!link) return;
+  if (!link) return;
 
- const actionCard = link.closest(".company-grid div");
+  const actionCard = link.closest(".company-grid div");
 
- displayActionModal(actionCard);
-})
+  displayActionModal(actionCard);
+});
 
-
-function displayActionModal(card){
+function displayActionModal(card) {
   const action = card.querySelector("h3").textContent;
 
   actions.innerHTML = `
@@ -71,8 +67,9 @@ function displayActionModal(card){
   actions.showModal();
   actions.querySelector("#close-btn").addEventListener("click", () => {
     actions.close();
-  })
+  });
 }
 
-
-
+actions.addEventListener("click", () => {
+    actions.close();
+});

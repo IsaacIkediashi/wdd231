@@ -293,6 +293,7 @@ h2 {
   color: var(--teal);
   font-weight: 600;
   cursor: pointer;
+  padding-top: 10px;
 }
 
 .company-grid a:hover {

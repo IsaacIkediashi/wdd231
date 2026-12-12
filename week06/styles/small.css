@@ -19,6 +19,10 @@
   --border: #dfe6e8;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   font-family: "DM sans", sans-serif;
   background:
@@ -235,6 +239,8 @@ a {
   border: 1px solid rgb(255 255 255 / 80%);
   backdrop-filter: blur(12px);
   box-shadow: 0 12px 32px rgb(18 59 117 / 9%);
+  margin: 10px auto 2.8rem;
+  width: 240px;
 }
 
 section h2 {
@@ -635,6 +641,7 @@ footer span {
 .currency-card img {
   border-radius: 18px;
   box-shadow: 0 8px 20px rgb(18 59 117 / 12%);
+  transition: transform 0.4s ease-in-out;
 }
 
 .currency-card span {
@@ -672,13 +679,21 @@ footer span {
   margin-top: 10px;
 }
 
-
 .currency-card p {
   color: var(--muted);
   font-size: 0.8rem;
   margin-top: 0.5rem;
   text-align: center;
 }
+
+.currency-card:hover{
+  transform: translateY(-14px);
+}
+
+.currency-card img:hover{
+  transform: scale(1.05);
+}
+
 @keyframes bounce {
   to {
     transform: translateY(-12px);
@@ -698,7 +713,8 @@ footer span {
   input,
   #button,
   .company-grid > div,
-  .page-loader, .currency-card{
+  .page-loader,
+  .currency-card {
     transition: none;
   }
 }

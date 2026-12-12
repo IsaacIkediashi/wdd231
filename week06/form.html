@@ -2,101 +2,104 @@
 <html lang="en">
 
 <head>
- <meta charset="UTF-8">
- <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <meta name="description" content="Manage customer relationships, organize contacts, track sales, and grow your business with NexusCRM, an all-in-one CRM solution.">
- <meta name="author" content="Isaac Ikediashi">
- <meta property="og:title" content="Nexus CRM | Manage Customers and Grow Your Business">
- <meta property="og:description" content="Simplify customer management with NexusCRM. Organize contacts, manage companies, track sales pipelines, and build stronger business relationships.">
- <meta property="og:type" content="website">
- <meta property="og:url" content="https://isaacikediashi.github.io/wdd231/week06/form.html">
- <meta property="og:image" content="https://isaacikediashi.github.io/wdd231/week06/images/og-image.webp">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Manage customer relationships, organize contacts, track sales, and grow your business with NexusCRM, an all-in-one CRM solution.">
+  <meta name="author" content="Isaac Ikediashi">
+  <meta property="og:title" content="Nexus CRM | Manage Customers and Grow Your Business">
+  <meta property="og:description"
+    content="Simplify customer management with NexusCRM. Organize contacts, manage companies, track sales pipelines, and build stronger business relationships.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://isaacikediashi.github.io/wdd231/week06/form.html">
+  <meta property="og:image" content="https://isaacikediashi.github.io/wdd231/week06/images/og-image.webp">
 
- <link rel="icon" href="favicon.ico">
- <link rel="preconnect" href="https://fonts.googleapis.com">
- <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
- <link
-  href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap"
-  rel="stylesheet">
+  <link rel="icon" href="favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
 
- <link rel="stylesheet" href="styles/small.css">
- <link rel="stylesheet" href="styles/large.css">
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/large.css">
 
- <script src="scripts/date.js" defer></script>
- <script src="scripts/navigation.js" defer></script>
- <script src="scripts/form.js" defer></script>
+  <script src="scripts/date.js" defer></script>
+  <script src="scripts/navigation.js" defer></script>
+  <script src="scripts/form.js" defer></script>
 
- <title>Nexus CRM | Customer Relationship Management</title>
+  <title>Nexus CRM</title>
 </head>
 
 <body>
- <header>
-  <img src="images/logo.webp" alt="Our company logo" width="64" height="64" loading="lazy">
-  <p>Nexus<span>CRM</span></p>
-  <nav>
-   <ul class="navigation">
-    <li><a href="index.html">Home</a></li>
-    <li><a>Features</a></li>
-    <li><a>Pricing</a></li>
-    <li><a>About</a></li>
-    <li><a>Contact</a></li>
-   </ul>
-
-   <div class="join">
-    <a href="form.html">Log In</a>
-    <a href="form.html">Get Started</a>
-   </div>
-  </nav>
-  <button aria-label="Open navigation menu" aria-expanded="false" class="menu"></button>
- </header>
- <main>
-  <form method="get" action="thankyou.html">
-
-   <label>
-    First Name*
-    <input type="text" title="Put your first name" name="fname" autocomplete="given-name" required>
-   </label>
-
-   <label>
-    Last Name*
-    <input type="text" title="Put your last name" name="lname" autocomplete="family-name" required>
-   </label>
-
-   <label>
-    Email*
-    <input type="email" title="Put your email" name="email" autocomplete="email" placeholder="name@example.com"
-     required>
-   </label>
-
-   <label>
-    Mobile number*:
-    <input type="tel" title="Put your phone number here" name="tel-number"
-     pattern="^\+?\d{1,4}?\s?(\(?\d{3}\)?\s?-?\s?\d{3}\s?-?\s?\d{4})$" autocomplete="tel" required>
-   </label>
-
-   <button id="button" type="submit">Join Us</button>
-  </form>
-
- </main>
- <footer>
-  <div class="footer-div">
-   <div class="logo">
+  <header>
     <img src="images/logo.webp" alt="Our company logo" width="64" height="64" loading="lazy">
-    <div class="logo-description">
-     <p>Nexus<span>CRM</span></p>
-     <small>Build. Manage. Grow.</small>
-    </div>
-   </div>
+    <p>Nexus<span>CRM</span></p>
+    <nav>
+      <ul class="navigation">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#features">Features</a></li>
+        <li><a href="index.html#rates">Rates</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html">Contact</a></li>
+      </ul>
+
+      <div class="join">
+        <a href="form.html">Log In</a>
+        <a href="form.html">Get Started</a>
+      </div>
+    </nav>
+    <button aria-label="Open navigation menu" aria-expanded="false" class="menu"></button>
+  </header>
+  <main>
+    <form method="get" action="thankyou.html">
+
+      <label>
+        First Name*
+        <input type="text" title="Put your first name" name="fname" autocomplete="given-name" required>
+      </label>
+
+      <label>
+        Last Name*
+        <input type="text" title="Put your last name" name="lname" autocomplete="family-name" required>
+      </label>
+
+      <label>
+        Email*
+        <input type="email" title="Put your email" name="email" autocomplete="email" placeholder="name@example.com"
+          required>
+      </label>
+
+      <label>
+        Mobile number*:
+        <input type="tel" title="Put your phone number here" name="tel-number"
+          pattern="^\+?\d{1,4}?\s?(\(?\d{3}\)?\s?-?\s?\d{3}\s?-?\s?\d{4})$" autocomplete="tel" required>
+      </label>
+
+      <button id="button" type="submit">Join Us</button>
+    </form>
+
+  </main>
+  <footer>
+    <div class="footer-div">
+      <div class="logo">
+        <img src="images/logo.webp" alt="Our company logo" width="64" height="64" loading="lazy">
+        <div class="logo-description">
+          <p>Nexus<span>CRM</span></p>
+          <small>Build. Manage. Grow.</small>
+        </div>
+      </div>
 
 
-   <div id="social-icons">
-    <a href="facebook.com"><img src="images/facebook.svg" alt="Github" width="40" height="40" loading="lazy"></a>
-        <a href="instagram.com"><img src="images/instagram.svg" alt="LinkedIn" width="40" height="40" loading="lazy"></a>
+      <div id="social-icons">
+        <a href="facebook.com"><img src="images/facebook.svg" alt="Github" width="40" height="40" loading="lazy"></a>
+        <a href="instagram.com"><img src="images/instagram.svg" alt="LinkedIn" width="40" height="40"
+            loading="lazy"></a>
         <a href="youtube.com"><img src="images/youtube.svg" alt="YouTube" width="40" height="40" loading="lazy"></a>
-   </div>
-  </div>
-  <p>&copy; <span class="cureent-year"></span> NexusCRM. All rights reserved.</p>
- </footer>
+      </div>
+    </div>
+    <p>&copy; <span class="cureent-year"></span> NexusCRM. All rights reserved.</p>
+  </footer>
 
 
 </body>

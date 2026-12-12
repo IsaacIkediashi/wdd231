@@ -85,7 +85,7 @@ actions.addEventListener("click", () => {
 async function getExchangeRates() {
   try {
     const response = await fetch(
-      "https://api.frankfurter.dev/v2/rates?base=USD&quotes=NGN,EUR,GBP",
+      "https://api.frankfurter.dev/v2/rates?base=USD&quotes=NGN,EUR,GBP,CAD,JPY,AUD,CHF,CNY,INR",
     );
     if (!response.ok) throw new Error(`HTTP: ${response.status}`);
 

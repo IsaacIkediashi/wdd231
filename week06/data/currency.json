@@ -22,5 +22,35 @@
     "name": "Canadian Dollar",
     "flag": "canada-flag.webp",
     "symbol": "$"
+  },
+  {
+    "code": "JPY",
+    "name": "Japanese Yen",
+    "flag": "japan-flag.webp",
+    "symbol": "¥"
+  },
+  {
+    "code": "AUD",
+    "name": "Australian Dollar",
+    "flag": "australia-flag.webp",
+    "symbol": "$"
+  },
+  {
+    "code": "CHF",
+    "name": "Swiss Franc",
+    "flag": "switzerland-flag.webp",
+    "symbol": "CHF"
+  },
+  {
+    "code": "CNY",
+    "name": "Chinese Yuan",
+    "flag": "china-flag.webp",
+    "symbol": "¥"
+  },
+  {
+    "code": "INR",
+    "name": "Indian Rupee",
+    "flag": "india-flag.webp",
+    "symbol": "₹"
   }
 ]

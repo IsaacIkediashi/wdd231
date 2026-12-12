@@ -714,7 +714,7 @@ footer span {
   #button,
   .company-grid > div,
   .page-loader,
-  .currency-card {
+  .currency-card, .currency-card img {
     transition: none;
   }
 }

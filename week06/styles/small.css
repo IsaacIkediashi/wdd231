@@ -704,7 +704,7 @@ footer span {
   input,
   #button,
   .company-grid > div,
-  .page-loader {
+  .page-loader, .currency-card{
     transition: none;
   }
 }

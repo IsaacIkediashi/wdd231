@@ -514,7 +514,6 @@ footer span {
 }
 
 .page-loader.hide {
-  opacity: 0;
   visibility: hidden;
 }
 

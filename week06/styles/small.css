@@ -672,12 +672,7 @@ footer span {
   color: var(--blue);
   margin-top: 10px;
 }
-.currency-card strong {
-  font-size: 2rem;
-  font-weight: 800;
-  color: var(--blue);
-  margin-top: 10px;
-}
+
 
 .currency-card p {
   color: var(-muted);

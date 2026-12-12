@@ -675,7 +675,7 @@ footer span {
 
 
 .currency-card p {
-  color: var(-muted);
+  color: var(--muted);
   font-size: 0.8rem;
   margin-top: 0.5rem;
   text-align: center;

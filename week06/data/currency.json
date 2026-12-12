@@ -1,0 +1,26 @@
+[
+  {
+    "code": "NGN",
+    "name": "Nigerian Naira",
+    "flag": "nigeria-flag.webp",
+    "symbol": "₦"
+  },
+  {
+    "code": "EUR",
+    "name": "Euro",
+    "flag": "europe-flag.webp",
+    "symbol": "€"
+  },
+  {
+    "code": "GBP",
+    "name": "British Pound",
+    "flag": "uk-flag.webp",
+    "symbol": "£"
+  },
+  {
+    "code": "CAD",
+    "name": "Canadian Dollar",
+    "flag": "canada-flag.webp",
+    "symbol": "$"
+  }
+]

@@ -1,5 +1,13 @@
 import { actionContent } from "./action.mjs";
 
+// const today = new Date();
+
+// const options = { weekday: "short", day: "numeric", month: "long"};
+
+// const formattedToDay = new Intl.DateTimeFormat("en-NG", options).format(today);
+
+const currencyCardsContainer = document.querySelector(".currency-container");
+
 let numberOfVisits = localStorage.getItem("visits") ?? 0;
 const visitMessage = document.querySelector("#visit-message");
 
@@ -71,5 +79,53 @@ function displayActionModal(card) {
 }
 
 actions.addEventListener("click", () => {
-    actions.close();
+  actions.close();
 });
+
+async function getExchangeRates() {
+  try {
+    const response = await fetch(
+      "https://api.frankfurter.dev/v2/rates?base=USD&quotes=NGN,EUR,GBP",
+    );
+    if (!response.ok) throw new Error(`HTTP: ${response.status}`);
+
+    const rates = await response.json();
+    rates.forEach((rate) => {
+      displayCurrencyCard(rate);
+    });
+  } catch (error) {
+    console.error("Status error:", error);
+  }
+}
+
+function displayCurrencyCard(rate) {
+  fetch("data/currency.json")
+    .then((response) => {
+      if (!response.ok) throw new Error(`HTTP: ${response.status}`);
+      return response.json();
+    })
+    .then((currencies) => {
+      const currency = currencies.find((item) => item.code === rate.quote);
+      if (!currency) return;
+
+      const card = document.createElement("article");
+      card.classList.add("currency-card");
+
+      card.innerHTML = ` <span>${rate.quote}</span>
+      <div class="card-symbol">
+      <h3>${currency.name}</h3> 
+      <img src="images/${currency.flag}" alt="${currency.name} flag" width="70" height="70" loading="lazy">
+      </div>
+      <strong>${currency.symbol} ${rate.rate}</strong>
+      <small>1 ${rate.base} = ${currency.symbol} ${rate.rate.toLocaleString()}</small>
+      <p>Latest reference date: ${rate.date}</p>`;
+
+      currencyCardsContainer.appendChild(card);
+    })
+    .catch((error) => {
+      console.error("Status error:", error);
+      currencyCardsContainer.textContent = "Unable to load currency rates.";
+    });
+}
+
+getExchangeRates();

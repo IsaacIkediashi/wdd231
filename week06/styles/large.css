@@ -47,6 +47,35 @@
   .hero-content {
     gap: 80px;
   }
+
+  
+.contact-form form {
+  width: 100%;
+}
+
+#textarea {
+  min-height: 80%;
+}
+
+.contact-grid img{
+  width: 70px;
+  height: 70px;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  width: 70%;
+  margin: 3rem auto;
+}
+
+
+.contact-grid div:nth-child(1) {
+  justify-content: start;
+  background: none;
+  gap: 70px;
+}
+
 }
 
 @media screen and (min-width: 1024px) {

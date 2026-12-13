@@ -8,28 +8,35 @@
     flex: 1 1 auto;
   }
 
-  li a{
+  li a {
     border-radius: 20px;
   }
 
   header {
     display: grid;
     grid-template-columns: 64px auto 1fr;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
   }
 
   header nav {
     display: flex;
     padding: 10px 60px;
     justify-content: center;
-
     align-items: center;
+  }
+
+  main{
+    margin-top: 8rem;
   }
 
   .join {
     display: none;
   }
 
-  #promotion{
+  #promotion {
     gap: 40px;
   }
 
@@ -53,5 +60,3 @@
     gap: 20px;
   }
 }
-
-

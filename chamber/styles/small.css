@@ -413,71 +413,7 @@ main {
   gap: 1rem;
 }
 
-.business-card {
-  padding: 1.1rem;
-}
 
-.business-heading {
-  text-align: center;
-  padding-bottom: 0.8rem;
-  border-bottom: 1px solid var(--border-color);
-}
-
-.business-heading h2 {
-  font:
-    700 1.1rem "Manrope",
-    sans-serif;
-}
-
-.business-heading p {
-  color: var(--muted-color);
-  font-size: 0.85rem;
-}
-
-.business-details {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  padding-top: 1rem;
-}
-
-.business-details img {
-  width: 100px;
-  height: 90px;
-  object-fit: contain;
-}
-
-.business-info p {
-  font-size: 0.85rem;
-  overflow-wrap: anywhere;
-  margin: 0.2rem 0;
-}
-
-.directory-list {
-  display: flex;
-  flex-direction: column;
-  gap: 0;
-}
-
-.directory-list .business-card {
-  display: grid;
-  grid-template-columns: 1fr;
-  border-radius: 0;
-  box-shadow: none;
-}
-
-.directory-list .business-card:nth-child(even) {
-  background: var(--secondary-color);
-  color: #ffff;
-}
-
-.directory-list .business-card:nth-child(even) .business-heading p {
-  color: #c4b9b9;
-}
-
-.directory-list .business-card:nth-child(even) a {
-  color: #ffff;
-}
 
 /* Tried neumorphism on my form */
 

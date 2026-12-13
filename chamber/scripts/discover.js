@@ -67,4 +67,3 @@ places.forEach((place) => {
  displayCards(place);
 })
 
-

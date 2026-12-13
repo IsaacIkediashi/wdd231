@@ -95,6 +95,7 @@ async function getExchangeRates() {
     });
   } catch (error) {
     console.error("Status error:", error);
+    currencyCardsContainer.textContent = "Unable to load currency rates...";
   }
 }
 
@@ -124,7 +125,7 @@ function displayCurrencyCard(rate) {
     })
     .catch((error) => {
       console.error("Status error:", error);
-      currencyCardsContainer.textContent = "Unable to load currency rates.";
+       currencyCardsContainer.innerHTML += `<p>Countries server not responding...</p>`;
     });
 }
 

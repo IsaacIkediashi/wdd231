@@ -154,7 +154,9 @@ a {
 
 .hero-content h1 {
   max-width: 680px;
-  font: 800 clamp(2rem, 5vw, 3.5rem) / 1.1 "Manrope", sans-serif;
+  font:
+    800 clamp(2rem, 5vw, 3.5rem) / 1.1 "Manrope",
+    sans-serif;
   letter-spacing: -0.04em;
 }
 
@@ -413,7 +415,71 @@ main {
   gap: 1rem;
 }
 
+.business-card {
+  padding: 1.1rem;
+}
 
+.business-heading {
+  text-align: center;
+  padding-bottom: 0.8rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.business-heading h2 {
+  font:
+    700 1.1rem "Manrope",
+    sans-serif;
+}
+
+.business-heading p {
+  color: var(--muted-color);
+  font-size: 0.85rem;
+}
+
+.business-details {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding-top: 1rem;
+}
+
+.business-details img {
+  width: 100px;
+  height: 90px;
+  object-fit: contain;
+}
+
+.business-info p {
+  font-size: 0.85rem;
+  overflow-wrap: anywhere;
+  margin: 0.2rem 0;
+}
+
+.directory-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.directory-list .business-card {
+  display: grid;
+  grid-template-columns: 1fr;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.directory-list .business-card:nth-child(even) {
+  background: var(--secondary-color);
+  color: #ffff;
+}
+
+.directory-list .business-card:nth-child(even) .business-heading p {
+  color: #c4b9b9;
+}
+
+.directory-list .business-card:nth-child(even) a {
+  color: #ffff;
+}
 
 /* Tried neumorphism on my form */
 
@@ -744,57 +810,54 @@ form button{
   }
 }
 
-.cards-container .card{
+.cards-container .card {
   display: grid;
-  grid-template-areas: 
-  "name"
-  "photograph"
-  "description"
-  "location"
-  "button";
+  grid-template-areas:
+    "name"
+    "photograph"
+    "description"
+    "location"
+    "button";
   box-shadow: 0 0 12px rgb(0 35 27 / 20%);
   border-radius: 8px;
   margin-bottom: 40px;
   padding: 1.2rem;
 }
 
-
-.card img{
+.card img {
   width: 300px;
   height: 200px;
 }
 
-
-.card img:hover{
+.card img:hover {
   transform: scale(1.5);
 }
 
-
-.card h2{
+.card h2 {
   grid-area: name;
 }
 
-.card figure{
+.card figure {
   grid-area: photograph;
 }
 
-.card p{
+.card p {
   grid-area: description;
 }
 
-.card address{
+.card address {
   grid-area: location;
 }
 
-.card button{
+.card button {
   grid-area: button;
   width: clamp(8rem, 55%, 10.4rem);
   height: 48px;
-  padding: 1rem .75rem;
+  padding: 1rem 0.75rem;
   border-radius: 18px;
   border: 1px solid var(--border-color);
   font-size: 1.1rem;
-  background: #6464C2;
+  background: #6464c2;
   color: #ffff;
   margin-top: 10px;
 }
@@ -818,18 +881,18 @@ form button{
   text-align: center;
 }
 
-#visit-message{
-  border: .1rem solid rgb(0 35 27 / 62%);
+#visit-message {
+  border: 0.1rem solid rgb(0 35 27 / 62%);
   border-radius: 20px;
   font-family: "DM sans", sans-serif;
   padding: 2rem;
   margin: 1rem auto;
-  background: #FAFEFE;
+  background: #fafefe;
   position: relative;
   overflow: visible;
 }
 
-.close-btn{
+.close-btn {
   position: absolute;
   top: -15px;
   right: 15px;
@@ -850,8 +913,6 @@ form button{
   background: var(--secondary-color);
   color: #ffff;
 }
-
-
 
 .site-footer p {
   font-size: 0.85rem;

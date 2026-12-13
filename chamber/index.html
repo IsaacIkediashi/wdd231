@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Discover local businesses, upcoming events, and business opportunities with the Lagos Business Chamber.">
-  <meta name="author" content="Isaac Ikediashi">
+  <meta name="author" content="Lagos Business Chamber">
   <meta property="og:title" content="Riverview Chamber of Commerce">
   <meta property="og:description" content="Discover and connect with businesses across Lagos, Nigeria.">
   <meta property="og:type" content="website">
@@ -40,11 +40,62 @@
   </header>
 
   <main>
-    
+    <section class="hero">
+      <img src="images/hero.webp" alt="Illustrated Lagos skyline showing the city and its business district" width="1300" height="750">
+      <div class="hero-content">
+        <p class="eyebrow">Lagos means business</p>
+        <h1 id="hero-title">Where local businesses connect and grow</h1>
+        <p>Build meaningful connections, discover trusted businesses, and find opportunities across Lagos.</p>
+        <a class="button" href="join.html">Become a Member</a>
+      </div>
+    </section>
+
+    <div class="home-grid">
+      <section class="panel events-section">
+        <div class="section-heading">
+          <p class="eyebrow">What's happening</p>
+          <h2 id="events-title">Current Events</h2>
+        </div>
+        <article class="event-item">
+          <div class="event-date"><strong>21</strong><span>NOV</span></div>
+          <div><h3>Lagos Business Networking Meetup</h3><p>Meet local entrepreneurs and build useful professional connections.</p><p class="event-meta">21 November 2026 · Ikeja, Lagos</p></div>
+        </article>
+        <article class="event-item">
+          <div class="event-date"><strong>05</strong><span>DEC</span></div>
+          <div><h3>Small Business Growth Workshop</h3><p>A practical session on improving visibility and reaching new customers.</p><p class="event-meta">5 December 2026 · Victoria Island, Lagos</p></div>
+        </article>
+      </section>
+
+      <section class="panel weather-section">
+        <div class="section-heading">
+          <p class="eyebrow">Lagos, Nigeria</p>
+          <h2 id="weather-title">Local Weather</h2>
+        </div>
+        <div id="weather-current" class="weather-current">
+          <p>Loading current weather…</p>
+        </div>
+        <h3 class="forecast-heading">3-Day Forecast</h3>
+        <div id="weather-forecast" class="forecast-grid">
+          <p>Loading forecast…</p>
+        </div>
+        <p class="weather-note">Weather data provided by OpenWeatherMap.</p>
+      </section>
+    </div>
+
+    <section class="spotlights-section">
+      <div class="section-heading">
+        <p class="eyebrow">Meet our members</p>
+        <h2 id="spotlights-title">Business Spotlights</h2>
+        <p>Explore a few of the businesses that make our local economy thrive.</p>
+      </div>
+      <div id="spotlights-container" class="spotlights-grid">
+        <p>Loading member spotlights…</p>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
-    <div><strong>Lagos Business Chamber</strong><p>Lagos, Nigeria</p><p>isaacikediashi192@gmail.com 08105606816</p></div>
+    <div><strong>Lagos Business Chamber</strong><p>Lagos, Nigeria</p><p>Replace this line with the chamber's verified email and phone number.</p></div>
     <div><p>© <span id="current-year"></span> Lagos Business Chamber</p><p>Last modified: <span id="lastModified"></span></p></div>
   </footer>
 </body>

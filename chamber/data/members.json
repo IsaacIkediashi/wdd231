@@ -1,10 +1,11 @@
+
 [
   {
     "companyName": "Lagos Technology Hub",
     "address": "15 Allen Avenue, Ikeja, Lagos",
     "phone": "+234 801 111 2222",
     "website": "https://www.andela.com",
-    "image": "",
+    "image": "images/lagos-technology-hub.webp",
     "membershipLevel": 3,
     "tagline": "Technology and Innovation"
   },
@@ -13,7 +14,7 @@
     "address": "22 Victoria Island, Lagos",
     "phone": "+234 802 222 3333",
     "website": "https://www.buyrentkenya.com",
-    "image": "",
+    "image": "images/riverview-properties.webp",
     "membershipLevel": 2,
     "tagline": "Real Estate and Property"
   },
@@ -22,7 +23,7 @@
     "address": "8 Marina Road, Lagos Island",
     "phone": "+234 803 333 4444",
     "website": "https://www.dangote.com",
-    "image": "",
+    "image": "images/greenfield-foods.webp",
     "membershipLevel": 1,
     "tagline": "Food and Agriculture"
   },
@@ -31,7 +32,7 @@
     "address": "12 Admiralty Way, Lekki, Lagos",
     "phone": "+234 804 444 5555",
     "website": "https://www.reliancehmo.com",
-    "image": "",
+    "image": "images/prime-medical-services.webp",
     "membershipLevel": 3,
     "tagline": "Healthcare Services"
   },
@@ -40,7 +41,7 @@
     "address": "30 Agege Motor Road, Lagos",
     "phone": "+234 805 555 6666",
     "website": "https://www.coursera.org",
-    "image": "",
+    "image": "images/bright-future-academy.webp",
     "membershipLevel": 2,
     "tagline": "Education and Training"
   },
@@ -49,7 +50,7 @@
     "address": "5 Apapa Road, Lagos",
     "phone": "+234 806 666 7777",
     "website": "https://www.dhl.com",
-    "image": "",
+    "image": "images/coastal-logistics.webp",
     "membershipLevel": 1,
     "tagline": "Transportation and Logistics"
   },
@@ -58,7 +59,7 @@
     "address": "18 Broad Street, Lagos Island",
     "phone": "+234 807 777 8888",
     "website": "https://www.pwc.com",
-    "image": "",
+    "image": "images/elite-financial-consultants.webp",
     "membershipLevel": 3,
     "tagline": "Financial Consulting"
   }

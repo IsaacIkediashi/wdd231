@@ -21,7 +21,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 140px;
+  scroll-padding-top: 20px;
 }
 
 body {
@@ -311,7 +311,7 @@ section h2 {
   gap: 10px;
 }
 
-.testimonials div {
+.currency-card {
   border-radius: 8px;
   background: rgb(255 255 255 / 60%);
   border: 1px solid rgb(255 255 255 / 85%);
@@ -326,7 +326,7 @@ section h2 {
   padding: 0.75rem;
   opacity: 0;
   backdrop-filter: blur(16px);
-  animation: slideIn 0.8s ease forwards;
+  animation: slideIn 1s ease forwards;
 }
 
 @keyframes slideIn {
@@ -407,6 +407,39 @@ label {
   display: block;
 }
 
+li.valid::marker {
+  content: "✓  ";
+  color: #32CD32;
+  font-weight: 900;
+}
+
+li.invalid::marker{
+  content: "✕  ";
+  color: #E53935;
+  font-weight: 900;
+}
+#email-help {
+  list-style: none;
+  padding: 0;
+  margin: -20px 30px 50px;
+}
+
+
+#fname-help, #lname-help, #tel-help{
+  margin: -20px 10px 50px;
+}
+
+#fname-help.valid::before, #lname-help.valid::before, #tel-help.valid::before{
+  content: "✓  ";
+  color: #32CD32;
+  font-weight: 900;
+}
+
+#fname-help.invalid::before, #lname-help.invalid::before, #tel-help.invalid::before{
+  content: "✕  ";
+  color: #E53935;
+  font-weight: 900;
+}
 #textarea,
 input {
   border: 1px solid var(--border);

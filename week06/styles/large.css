@@ -1,4 +1,14 @@
 @media screen and (min-width: 768px) {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 140px;
+  }
+
+  .form-header,
+  .rates-header {
+    position: relative;
+  }
+
   .navigation {
     display: flex;
     width: 100%;
@@ -28,7 +38,7 @@
     align-items: center;
   }
 
-  main{
+  main {
     margin-top: 8rem;
   }
 
@@ -48,34 +58,31 @@
     gap: 80px;
   }
 
-  
-.contact-form form {
-  width: 100%;
-}
+  .contact-form form {
+    width: 100%;
+  }
 
-#textarea {
-  min-height: 80%;
-}
+  #textarea {
+    min-height: 80%;
+  }
 
-.contact-grid img{
-  width: 70px;
-  height: 70px;
-}
+  .contact-grid img {
+    width: 70px;
+    height: 70px;
+  }
 
-.contact-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  width: 70%;
-  margin: 3rem auto;
-}
+  .contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    width: 70%;
+    margin: 3rem auto;
+  }
 
-
-.contact-grid div:nth-child(1) {
-  justify-content: start;
-  background: none;
-  gap: 70px;
-}
-
+  .contact-grid div:nth-child(1) {
+    justify-content: start;
+    background: none;
+    gap: 70px;
+  }
 }
 
 @media screen and (min-width: 1024px) {

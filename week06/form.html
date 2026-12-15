@@ -32,7 +32,7 @@
 </head>
 
 <body>
-  <header>
+  <header class="form-header">
     <img src="images/logo.webp" alt="Our company logo" width="64" height="64" loading="lazy">
     <p>Nexus<span>CRM</span></p>
     <nav>
@@ -53,29 +53,33 @@
   </header>
   <main class="form-main">
     <h1 id="form-head">Nexus<span>CRM</span></h1>
-    <form method="get" action="thankyou.html">
+    <form method="get" action="thankyou.html" novalidate>
  
       <label>
         First Name*
-        <input type="text" title="Put your first name" name="fname" autocomplete="given-name" required>
+        <input type="text" title="Include first name" id="fname"  name="fname" autocomplete="given-name" required>
       </label>
+      <p id="fname-help"></p>
 
       <label>
         Last Name*
-        <input type="text" title="Put your last name" name="lname" autocomplete="family-name" required>
+        <input type="text" title="Include last name" id="lname" name="lname" autocomplete="family-name" required>
       </label>
+      <p id="lname-help"></p>
 
       <label>
         Email*
-        <input type="email" title="Put your email" name="email" autocomplete="email" placeholder="name@example.com"
+        <input type="email" title="put your email" id="email" name="email" autocomplete="email" placeholder="name@example.com"
           required>
       </label>
+      <ul id="email-help"></ul>
 
       <label>
         Mobile number*:
-        <input type="tel" title="Put your phone number here" name="tel-number"
+        <input type="tel" title="put your phone number here" id="telephone" name="tel-number"
           pattern="^\+?\d{1,4}?\s?(\(?\d{3}\)?\s?-?\s?\d{3}\s?-?\s?\d{4})$" autocomplete="tel" required>
       </label>
+      <p id="tel-help"></p>
 
       <button id="button" type="submit">Join Us</button>
     </form>

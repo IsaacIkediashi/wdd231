@@ -11,7 +11,7 @@ const visitMessage = document.querySelector("#visit-message");
 
 visitMessage.innerHTML = `
  <button class="close-btn" popovertarget="visit-message" popovertargetaction="hide">x</button>
- <p></p>`;
+ <p class ="welcome-msg"></p>`;
 
 const msToDays = 86400000;
 const date = Date.now();
@@ -19,15 +19,15 @@ const date = Date.now();
 const lastVisit = localStorage.getItem("last-visit");
 
 if (lastVisit == null) {
-  visitMessage.querySelector("p").textContent =
+  visitMessage.querySelector(".welcome-msg").textContent =
     "Welcome! Let us know if you have any questions.";
 } else {
   const timeDifference = date - Number(lastVisit);
   if (timeDifference < msToDays) {
-    visitMessage.querySelector("p").textContent = "Back so soon, Awesome!";
+    visitMessage.querySelector(".welcome-msg").textContent = "Back so soon, Awesome!";
   } else {
     const daysBetweenVisits = Math.floor(timeDifference / msToDays);
-    visitMessage.querySelector("p").textContent =
+    visitMessage.querySelector(".welcome-msg").textContent =
       `You last visited ${daysBetweenVisits} between ${daysBetweenVisits == 1 ? "day" : "days"} ago.`;
   }
 }

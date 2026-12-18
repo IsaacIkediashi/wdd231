@@ -55,7 +55,7 @@
   }
 
   .hero-content {
-    gap: 80px;
+    gap: 50px;
   }
 
   .contact-form form {
@@ -83,6 +83,19 @@
     background: none;
     gap: 70px;
   }
+
+  .footer-div {
+  display: flex;
+  align-items: center;
+}
+
+
+
+footer p {
+  font-size: 17px;
+  font-weight: 800;
+  text-align: center;
+}
 }
 
 @media screen and (min-width: 1024px) {

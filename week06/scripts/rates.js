@@ -8,8 +8,9 @@ async function getExchangeRates() {
     if (!response.ok) throw new Error(`HTTP: ${response.status}`);
 
     const rates = await response.json();
+    const currencies =  await getCurrencies();
     rates.forEach((rate) => {
-      displayCurrencyCard(rate);
+      displayCurrencyCard(rate, currencies);
     });
   } catch (error) {
     console.error("Status error:", error);
@@ -17,20 +18,13 @@ async function getExchangeRates() {
   }
 }
 
-function displayCurrencyCard(rate) {
-  fetch("data/currency.json")
-    .then((response) => {
-      if (!response.ok) throw new Error(`HTTP: ${response.status}`);
-      return response.json();
-    })
-    .then((currencies) => {
-      const currency = currencies.find((item) => item.code === rate.quote);
-      if (!currency) return;
+function displayCurrencyCard(rate, currencies) {
+  const currency = currencies.find((item) => item.code === rate.quote);
+  if (!currency) return;
+  const card = document.createElement("article");
+  card.classList.add("currency-card");
 
-      const card = document.createElement("article");
-      card.classList.add("currency-card");
-
-      card.innerHTML = ` <span>${rate.quote}</span>
+  card.innerHTML = ` <span>${rate.quote}</span>
       <div class="card-symbol">
       <h3>${currency.name}</h3> 
       <img src="images/${currency.flag}" alt="${currency.name} flag" width="70" height="70" loading="lazy">
@@ -39,12 +33,18 @@ function displayCurrencyCard(rate) {
       <small>1 ${rate.base} = ${currency.symbol} ${rate.rate.toLocaleString()}</small>
       <p>Latest reference date: ${rate.date}</p>`;
 
-      currencyCardsContainer.appendChild(card);
+  currencyCardsContainer.appendChild(card);
+}
+
+function getCurrencies() {
+  return fetch("data/currency.json")
+    .then((response) => {
+      if (!response.ok) throw new Error(`HTTP: ${response.status}`);
+      return response.json();
     })
     .catch((error) => {
       console.error("Status error:", error);
-       currencyCardsContainer.innerHTML += `<p>Countries server not responding...</p>`;
+      currencyCardsContainer.innerHTML += `<p>Countries server not responding...</p>`;
     });
 }
-
 getExchangeRates();

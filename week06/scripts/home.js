@@ -28,7 +28,7 @@ if (lastVisit == null) {
   } else {
     const daysBetweenVisits = Math.floor(timeDifference / msToDays);
     visitMessage.querySelector(".welcome-msg").textContent =
-      `You last visited ${daysBetweenVisits} between ${daysBetweenVisits == 1 ? "day" : "days"} ago.`;
+      `You last visited ${daysBetweenVisits} ${daysBetweenVisits == 1 ? "day" : "days"} ago.`;
   }
 }
 
@@ -78,6 +78,8 @@ function displayActionModal(card) {
   });
 }
 
-actions.addEventListener("click", () => {
-  actions.close();
+actions.addEventListener("click", (e) => {
+  if (e.target() === actions){
+      actions.close();
+  }
 });

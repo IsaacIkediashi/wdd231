@@ -64,7 +64,8 @@ header p {
   font-size: 1.7rem;
 }
 
-header span, #form-head span{
+header span,
+#form-head span {
   color: var(--blue);
 }
 
@@ -159,7 +160,7 @@ main {
   position: relative;
   overflow: hidden;
   border-radius: 14px;
-  margin-bottom: .5rem;
+  margin-bottom: 0.5rem;
   height: clamp(490px, 55vw, 500px);
 }
 
@@ -185,7 +186,7 @@ main {
 }
 
 .hero h1 {
-  font-size: 3rem;
+  font-size: 2.7rem;
   letter-spacing: -0.04em;
   color: var(--second-blue);
 }
@@ -200,7 +201,8 @@ h2 {
   padding-left: 20px;
   display: grid;
   grid-template-columns: 1fr;
-  gap: 20px;
+  gap: 50px;
+  margin-top: 15px;
 }
 
 a {
@@ -255,7 +257,7 @@ section h2 {
 .button {
   position: absolute;
   margin-left: 20px;
-  bottom: 40px;
+  bottom: 25px;
 }
 
 .company-grid > div {
@@ -389,7 +391,7 @@ section h2 {
   margin-top: -20px;
 }
 
-figure img{
+figure img {
   width: 100px;
   height: 100px;
 }
@@ -415,7 +417,7 @@ form {
   margin-top: 30px;
 }
 
-.form-main{
+.form-main {
   gap: 20px;
 }
 label {
@@ -430,13 +432,13 @@ label {
 
 li.valid::marker {
   content: "✓  ";
-  color: #32CD32;
+  color: #32cd32;
   font-weight: 900;
 }
 
-li.invalid::marker{
+li.invalid::marker {
   content: "✕  ";
-  color: #E53935;
+  color: #e53935;
   font-weight: 900;
 }
 #email-help {
@@ -445,20 +447,25 @@ li.invalid::marker{
   margin: -20px 30px 50px;
 }
 
-
-#fname-help, #lname-help, #tel-help{
+#fname-help,
+#lname-help,
+#tel-help {
   margin: -20px 10px 50px;
 }
 
-#fname-help.valid::before, #lname-help.valid::before, #tel-help.valid::before{
+#fname-help.valid::before,
+#lname-help.valid::before,
+#tel-help.valid::before {
   content: "✓  ";
-  color: #32CD32;
+  color: #32cd32;
   font-weight: 900;
 }
 
-#fname-help.invalid::before, #lname-help.invalid::before, #tel-help.invalid::before{
+#fname-help.invalid::before,
+#lname-help.invalid::before,
+#tel-help.invalid::before {
   content: "✕  ";
-  color: #E53935;
+  color: #e53935;
   font-weight: 900;
 }
 #textarea,
@@ -522,7 +529,7 @@ input:focus,
   font-size: 1.1rem;
 }
 
-.close-btn:focus{
+.close-btn:focus {
   outline: none;
 }
 
@@ -763,7 +770,6 @@ footer span {
   transform: scale(1.05);
 }
 
-
 .contact-form p {
   text-align: center;
   font-size: 1.2rem;
@@ -773,7 +779,7 @@ footer span {
   font-size: 1.2rem;
 }
 
-.contact-grid img{
+.contact-grid img {
   width: 60px;
   height: 60px;
 }
@@ -790,14 +796,11 @@ footer span {
   border-radius: 12px;
 }
 
-.contact-info{
+.contact-info {
   display: grid;
 }
 
-
-
-
-.contact-grid div:nth-child(1){
+.contact-grid div:nth-child(1) {
   display: grid;
   margin: 40px 0px;
   background: var(--white);
@@ -806,7 +809,6 @@ footer span {
   width: 90%;
   justify-self: center;
 }
-
 
 @keyframes bounce {
   to {

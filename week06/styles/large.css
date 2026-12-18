@@ -46,17 +46,24 @@
     display: none;
   }
 
-  #promotion {
-    gap: 40px;
-  }
 
   .menu {
     display: none;
   }
 
+  .hero h1 {
+  font-size: 3rem;
+  }
+
   .hero-content {
     gap: 50px;
   }
+  
+
+
+.button {
+  bottom: 40px;
+}
 
   .contact-form form {
     width: 100%;

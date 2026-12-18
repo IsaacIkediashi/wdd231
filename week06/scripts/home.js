@@ -40,7 +40,7 @@ localStorage.setItem("visits", numberOfVisits);
 
 const loader = document.querySelector(".page-loader");
 
-window.addEventListener("load", () => {
+window.addEventListener("DOMContentLoaded", () => {
   setTimeout(() => {
     loader.classList.add("hide");
   }, 1700);

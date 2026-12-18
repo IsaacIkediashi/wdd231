@@ -52,15 +52,18 @@
     <button aria-label="Open navigation menu" aria-expanded="false" class="menu"></button>
   </header>
   <main>
-   
+
     <section id="rates">
       <p class="rates">Exchange Rates</p>
       <h2>Currency Overview</h2>
-      <div><button data-id="Africa">Africa</button>
-      <button data-id="Europe">Europe</button>
-    <button data-id="Asia">Asia</button>
-    <button data-id="Oceania">Oceania</button>
-  <button id="favorites-btn">Favorites</button></div>
+      <p id="total-number">Total: <span class="card-total"></span></p>
+      <div class="filter-buttons">
+        <button data-name="All">All</button><button data-name="Africa">Africa</button>
+        <button data-name="Europe">Europe</button>
+        <button data-name="Asia">Asia</button>
+        <button data-name="Oceania">Oceania</button>
+        <button id="favorites-btn">Favorites</button>
+      </div>
       <div class="currency-container"></div>
     </section>
 

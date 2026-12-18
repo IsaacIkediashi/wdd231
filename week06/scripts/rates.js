@@ -1,4 +1,31 @@
 const currencyCardsContainer = document.querySelector(".currency-container");
+const filterButtons = document.querySelectorAll("#rates button");
+
+const totalCards = document.querySelector(".card-total");
+
+const continentButtons = [...filterButtons];
+
+
+
+
+
+let rates = [];
+let currencies = [];
+
+continentButtons.forEach((button) => {
+  button.addEventListener("click", () => {
+    const currenciesList = button.dataset.name == "All" ? currencies : currencies.filter(
+    (currency) => currency.continent === button.dataset.name); 
+
+    totalCards.textContent = `${currenciesList.reduce(count => count + 1, 0)}`;
+    
+    currencyCardsContainer.innerHTML = "";
+    rates.forEach((rate) => {
+      displayCurrencyCard(rate, currenciesList);
+    });
+
+  });
+});
 
 async function getExchangeRates() {
   try {
@@ -7,8 +34,12 @@ async function getExchangeRates() {
     );
     if (!response.ok) throw new Error(`HTTP: ${response.status}`);
 
-    const rates = await response.json();
-    const currencies =  await getCurrencies();
+    rates = await response.json();
+
+    currencies = await getCurrencies();
+
+        totalCards.textContent = `${currencies.reduce(count => count + 1, 0)}`;
+
     rates.forEach((rate) => {
       displayCurrencyCard(rate, currencies);
     });
@@ -47,4 +78,7 @@ function getCurrencies() {
       currencyCardsContainer.innerHTML += `<p>Countries server not responding...</p>`;
     });
 }
+
 getExchangeRates();
+
+

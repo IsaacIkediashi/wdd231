@@ -79,7 +79,7 @@ function displayActionModal(card) {
 }
 
 actions.addEventListener("click", (e) => {
-  if (e.target() === actions){
+  if (e.target() == actions){
       actions.close();
   }
 });

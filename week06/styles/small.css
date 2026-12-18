@@ -8,7 +8,7 @@
   --blue: #174ea6;
   --second-blue: #123b75;
   --teal: #17967a;
-  --cream: #f1eddb;
+  --cream: #f5f2e5;
   --white: #f8faf9;
 
   /* Supporting design colors */
@@ -762,12 +762,56 @@ footer span {
   text-align: center;
 }
 
-.currency-card:hover {
-  transform: translateY(-14px);
-}
+
 
 .currency-card img:hover {
   transform: scale(1.05);
+}
+
+.filter-buttons {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+}
+
+#rates
+{
+  margin-top: -80px;
+}
+
+
+#rates button {
+  padding: 12px 22px;
+  border-radius: 20px;
+  background: rgb(255 255 255 / 65%);
+  border: 1px solid rgb(255 255 255 / 85%);
+  backdrop-filter: blur(16px);
+  color: var(--second-blue);
+  font-family: "DM sans", sans-serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgb(18 59 117 / 8%);
+  transition: 0.3s ease;
+}
+
+#total-number {
+  font-weight: 800;
+  font-size: 1.5rem;
+  padding: 20px 1.6rem 40px;
+}
+
+#rates button:hover,
+#rates button.active {
+  background: var(--blue);
+  color: var(--white);
+  border-color: var(--blue);
+  transform: translateY(-3px);
+}
+
+#rates button:focus-visible {
+  outline: 3px solid var(--teal);
+  outline-offset: 3px;
 }
 
 .contact-form p {

@@ -43,7 +43,7 @@ const loader = document.querySelector(".page-loader");
 window.addEventListener("DOMContentLoaded", () => {
   setTimeout(() => {
     loader.classList.add("hide");
-  }, 1700);
+  }, 1500);
   setTimeout(() => {
     visitMessage.showPopover();
   }, 3000);

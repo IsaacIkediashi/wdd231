@@ -33,8 +33,7 @@
 
   header nav {
     display: flex;
-    padding: 10px 60px;
-    justify-content: center;
+    padding: 10px 0px 10px 60px;
     align-items: center;
   }
 
@@ -46,24 +45,21 @@
     display: none;
   }
 
-
   .menu {
     display: none;
   }
 
   .hero h1 {
-  font-size: 3rem;
+    font-size: 3rem;
   }
 
   .hero-content {
     gap: 50px;
   }
-  
 
-
-.button {
-  bottom: 40px;
-}
+  .button {
+    bottom: 40px;
+  }
 
   .contact-form form {
     width: 100%;
@@ -91,25 +87,52 @@
     gap: 70px;
   }
 
+
+  .category{
+    display: none;
+  }
+
+
   .footer-div {
-  display: flex;
-  align-items: center;
-}
+    display: flex;
+    align-items: center;
+  }
 
-.logo-description p{
-  text-align: left;
-}
+  .logo-description p {
+    text-align: left;
+  }
 
-footer p {
-  font-size: 17px;
-  font-weight: 800;
-  text-align: center;
-}
+  footer p {
+    font-size: 17px;
+    font-weight: 800;
+    text-align: center;
+  }
 }
 
 @media screen and (min-width: 1024px) {
   header nav {
     gap: 100px;
+  }
+
+  .filter-buttons {
+    display: flex;
+    gap: 40px;
+    justify-content: space-around;
+  }
+
+  
+
+  #rates button:hover,
+  #rates button.active {
+    background: var(--blue);
+    color: var(--white);
+    border-color: var(--blue);
+    transform: translateY(-3px);
+  }
+
+  #rates button:focus-visible {
+    outline: 3px solid var(--teal);
+    outline-offset: 3px;
   }
 
   .join {

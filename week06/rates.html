@@ -56,14 +56,22 @@
     <section id="rates">
       <p class="rates">Exchange Rates</p>
       <h2>Currency Overview</h2>
-      <p id="total-number">Total: <span class="card-total"></span></p>
-      <div class="filter-buttons">
-        <button data-name="All">All</button><button data-name="Africa">Africa</button>
-        <button data-name="Europe">Europe</button>
-        <button data-name="Asia">Asia</button>
-        <button data-name="Oceania">Oceania</button>
-        <button id="favorites-btn">Favorites</button>
+      <div class="about-cards">
+        <div class="card-info">
+          <p id="total-number">Total: <span class="card-total"></span></p> 
+          <button class="category"><img src="images/category.svg" alt="Currencies Categories" width="42" height="42"></button>
+          <dialog id="category-filter" popover></dialog>
+        </div>
+        <div class="filter-buttons">
+          <button data-name="All">All</button>
+          <button data-name="Africa">Africa</button>
+          <button data-name="Europe">Europe</button>
+          <button data-name="Asia">Asia</button>
+          <button data-name="Oceania">Oceania</button>
+          <button id="favorites-btn" data-name="Favorites">Favorites</button>
+        </div>
       </div>
+
       <div class="currency-container"></div>
     </section>
 

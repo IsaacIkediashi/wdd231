@@ -402,7 +402,6 @@ figure img {
 }
 
 form {
-  width: min(90%, 600px);
   margin: 1rem auto;
   padding: 2rem;
   background: rgb(255 255 255 / 65%);
@@ -877,9 +876,7 @@ footer span {
 .contact-grid span {
   display: flex;
   gap: 1rem;
-  background: var(--white);
-  padding: 1.5rem;
-  border-radius: 12px;
+  padding: 1rem 0px 1rem 20px;
 }
 
 .contact-info {
@@ -892,8 +889,12 @@ footer span {
   background: var(--white);
   border-radius: 12px;
   padding: 1.2rem;
-  width: 90%;
   justify-self: center;
+}
+
+.contact-grid div:nth-child(1),
+form {
+  width: min(90%, 600px);
 }
 
 @keyframes bounce {

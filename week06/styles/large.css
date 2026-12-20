@@ -81,17 +81,21 @@
     margin: 3rem auto;
   }
 
+  .contact-grid span {
+    background: var(--white);
+    padding: 1.5rem;
+    border-radius: 12px;
+  }
+
   .contact-grid div:nth-child(1) {
-    justify-content: start;
+    justify-content: end;
     background: none;
     gap: 70px;
   }
 
-
-  .category{
+  .category {
     display: none;
   }
-
 
   .footer-div {
     display: flex;
@@ -119,8 +123,6 @@
     gap: 40px;
     justify-content: space-around;
   }
-
-  
 
   #rates button:hover,
   #rates button.active {

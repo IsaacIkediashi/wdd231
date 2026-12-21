@@ -209,7 +209,7 @@ a {
   text-decoration: none;
 }
 
-.hero a {
+.hero-button {
   background: var(--blue);
   box-shadow: 0 8px 20px rgb(23 78 166 / 20%);
   color: white;
@@ -219,6 +219,9 @@ a {
   padding-bottom: 15px;
   text-align: center;
   transition: 0.3s;
+  position: absolute;
+  margin-left: 20px;
+  bottom: 25px;
 }
 
 .hero a:hover {
@@ -252,12 +255,6 @@ section h2 {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
   gap: 15px;
-}
-
-.button {
-  position: absolute;
-  margin-left: 20px;
-  bottom: 25px;
 }
 
 .company-grid > div {
@@ -851,7 +848,7 @@ footer span {
   transition: 0.3s ease;
 }
 
-#category-filter .filterpop-buttons button:hover {
+.filterpop-buttons button:hover {
   background: var(--blue);
   color: white;
 }

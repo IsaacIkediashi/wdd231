@@ -140,7 +140,6 @@ async function getExchangeRates() {
   } catch (error) {
     console.error("Status error:", error);
     currencyCardsContainer.textContent = "Unable to load currency rates...";
-    aboutCards.style.display = "none";
   }
 }
 

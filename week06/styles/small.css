@@ -549,6 +549,12 @@ input:focus,
   margin-top: 20px;
 }
 
+.application-details div {
+  text-align: left;
+  margin: 0 auto;
+  width: fit-content;
+}
+
 .thankyou,
 .application-details {
   text-align: center;
@@ -763,6 +769,10 @@ footer span {
 
 .currency-card img:hover {
   transform: scale(1.05);
+}
+
+.about-cards {
+  display: none;
 }
 
 #rates {

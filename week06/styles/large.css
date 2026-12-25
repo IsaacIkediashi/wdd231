@@ -110,6 +110,10 @@
     display: none;
   }
 
+  footer{
+    padding: 20px;
+  }
+
   .footer-div {
     display: flex;
     align-items: center;

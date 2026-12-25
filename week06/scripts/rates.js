@@ -1,12 +1,13 @@
 const currencyCardsContainer = document.querySelector(".currency-container");
-const filterButtons = document.querySelectorAll(".filter-buttons button");
 const aboutCards = document.querySelector(".about-cards");
+const showCalculator = document.querySelector("#calculator");
 
 const category = document.querySelector(".category");
 const categoryFilter = document.querySelector("#category-filter");
 
 const totalCards = document.querySelector(".card-total");
 
+const elements = [aboutCards, categoryFilter];
 
 document.addEventListener("click", (e) => {
   if (!categoryFilter.contains(e.target) && !category.contains(e.target)) {
@@ -20,15 +21,17 @@ categoryFilter.innerHTML = `<div class="filterpop-buttons">
           <button data-name="Asia">Asia</button>
           <button data-name="Oceania">Oceania</button>
           <button id="favorites-btn" data-name="Favorites">Favorites</button>
+          <button data-name="Estimations" class="calculator">Currency Calculator</button>
         </div>`;
 
 category.addEventListener("click", () => {
   categoryFilter.showPopover();
 });
 
-categoryFilter.addEventListener("click", (e) => {
+elements.forEach((element) => {
+  element.addEventListener("click", (e) => {
   const button = e.target.closest("button");
-  if (!button) return;
+  if (!button || !button.dataset.name) return;
 
   if (button.dataset.name == "Favorites") {
     const favoriteCount = favoritesList.length;
@@ -41,13 +44,9 @@ categoryFilter.addEventListener("click", (e) => {
         displayCurrencyCard(rate, favoritesList);
       });
     }
+  } else if(button.dataset.name == "Estimations"){
+     showCalculator.showPopover();
   } else {
-    buttonAddListener(button);
-  }
-});
-
-function buttonAddListener(button) {
-  button.addEventListener("click", () => {
     const currenciesList =
       button.dataset.name == "All"
         ? currencies
@@ -58,34 +57,18 @@ function buttonAddListener(button) {
     totalCards.textContent = `${currenciesList.reduce((count) => count + 1, 0)}`;
 
     currencyCardsContainer.innerHTML = "";
-    if (button.dataset.name == "Favorites") {
-      const favoriteCount = favoritesList.length;
-      totalCards.textContent = `${favoriteCount}`;
-      currencyCardsContainer.innerHTML = "";
-      if (favoriteCount == 0) {
-        currencyCardsContainer.innerHTML = `<p class="unsaved-msg">No saved favorites</p>`;
-      } else {
-        rates.forEach((rate) => {
-          displayCurrencyCard(rate, favoritesList);
-        });
-      }
-    } else {
-      rates.forEach((rate) => {
-        displayCurrencyCard(rate, currenciesList);
-      });
-    }
-  });
-}
+
+    rates.forEach((rate) => {
+      displayCurrencyCard(rate, currenciesList);
+    });
+  }
+});
+})
+
 
 let rates = [];
 let currencies = [];
-let favoritesList = [];
-
-const continentButtons = [...filterButtons];
-
-continentButtons.forEach((button) => {
-  buttonAddListener(button);
-});
+let favoritesList = JSON.parse(localStorage.getItem("favorite-list")) ?? [];
 
 currencyCardsContainer.addEventListener("click", (e) => {
   const clicked = e.target;
@@ -112,12 +95,11 @@ currencyCardsContainer.addEventListener("click", (e) => {
     } else {
       favoritesList.push(currency);
     }
+    localStorage.setItem("favorite-list", JSON.stringify(favoritesList));
   } else {
     return;
   }
 });
-
-
 
 async function getExchangeRates() {
   try {
@@ -128,11 +110,17 @@ async function getExchangeRates() {
 
     rates = await response.json();
 
-    currencies = await getCurrencies();
+    try {
+      currencies = await getCurrencies();
+    } catch (error) {
+      currencyCardsContainer.innerHTML = `<p>Countries server not responding...</p>`;
+    }
 
     totalCards.textContent = `${currencies.reduce((count) => count + 1, 0)}`;
 
     aboutCards.style.display = "block";
+
+    createCalculator();
 
     rates.forEach((rate) => {
       displayCurrencyCard(rate, currencies);
@@ -160,7 +148,7 @@ function displayCurrencyCard(rate, currencies) {
       <p>Latest reference date: ${rate.date}</p>
       <button class="fav-btn"></button>`;
 
-  if (favoritesList.includes(currency)) {
+  if (favoritesList.some((favorite) => favorite.code === currency.code)) {
     card.querySelector(".fav-btn").textContent = "♥";
   } else {
     card.querySelector(".fav-btn").textContent = "♡";
@@ -177,8 +165,71 @@ function getCurrencies() {
     })
     .catch((error) => {
       console.error("Status error:", error);
-      currencyCardsContainer.innerHTML += `<p>Countries server not responding...</p>`;
+      throw error;
     });
 }
 
 getExchangeRates();
+
+function options() {
+  let currenciesOption = "";
+  currencies.forEach((currency) => {
+    currenciesOption += `<option value="${currency.name}">${currency.country}</option>`;
+  });
+  return currenciesOption;
+}
+
+function createCalculator() {
+  showCalculator.innerHTML = `<div>
+<label> Select a pair currency:
+<select id="currency-second">${options()}</select>
+</label>
+<div class="calculated-result"></div>
+<label> Select a base currency: <select id="currency-first">${options()}</select>
+</label>
+  <label for="currency-input">
+  </label>
+  <input type="number" id="currency-input">
+</div>`;
+
+  calculateCurrency();
+}
+
+function calculateCurrency() {
+  const result = showCalculator.querySelector(".calculated-result");
+  const primaryCurrency = showCalculator.querySelector("#currency-first");
+  const secondaryCurrency = showCalculator.querySelector("#currency-second");
+
+  const currencyInput = showCalculator.querySelector("#currency-input");
+
+  function convert() {
+    if (!currencyInput.value) {
+      result.textContent = "";
+      return;
+    }
+    const baseCurrency = currencies.find(
+      (item) => item.name === primaryCurrency.value,
+    );
+    const secondCurrency = currencies.find(
+      (item) => item.name === secondaryCurrency.value,
+    );
+
+    const baseRate =
+      baseCurrency.code == "USD"
+        ? 1
+        : rates.find((rate) => rate.quote === baseCurrency.code)?.rate;
+    const secondRate =
+      secondCurrency.code == "USD"
+        ? 1
+        : rates.find((rate) => rate.quote === secondCurrency.code)?.rate;
+
+    if (!baseRate || !secondRate) return;
+
+    const resultAmount = (Number(currencyInput.value) * secondRate) / baseRate;
+    result.textContent =` ${secondCurrency.symbol} ${resultAmount.toLocaleString()}`;
+  }
+
+  currencyInput.addEventListener("input", convert);
+  primaryCurrency.addEventListener("change", convert);
+  secondaryCurrency.addEventListener("change", convert);
+}

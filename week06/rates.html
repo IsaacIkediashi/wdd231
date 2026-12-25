@@ -58,8 +58,9 @@
       <h2>Currency Overview</h2>
       <div class="about-cards">
         <div class="card-info">
-          <p id="total-number">Total: <span class="card-total"></span></p> 
+          <p id="total-number">Total: <span class="card-total"></span></p>
           <button class="category"><img src="images/category.svg" alt="Currencies Categories" width="42" height="42"></button>
+          <dialog id="calculator" popover></dialog>
           <dialog id="category-filter" popover></dialog>
         </div>
         <div class="filter-buttons">
@@ -69,10 +70,12 @@
           <button data-name="Asia">Asia</button>
           <button data-name="Oceania">Oceania</button>
           <button id="favorites-btn" data-name="Favorites">Favorites</button>
+          <button data-name="Estimations" class="calculator">Currency Calculator</button>
         </div>
       </div>
 
       <div class="currency-container"></div>
+
     </section>
 
   </main>

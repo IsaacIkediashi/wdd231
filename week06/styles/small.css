@@ -664,13 +664,19 @@ footer span {
   appearance: none;
 }
 
+.actions h1 {
+  text-align: center;
+}
+
 .actions p {
   margin-bottom: 1rem;
 }
 
 .actions li {
+  margin-left: 1rem;
   margin-bottom: 5px;
 }
+
 .actions li::marker {
   color: var(--teal);
 }
@@ -679,7 +685,7 @@ footer span {
   margin-top: 2.2rem;
 }
 
-.actions #close-btn {
+#close-btn {
   position: absolute;
   cursor: pointer;
   top: 20px;
@@ -688,6 +694,10 @@ footer span {
   height: 52px;
   border-radius: 50%;
   border: 1px solid var(--muted);
+}
+
+#close-btn:focus {
+  outline: none;
 }
 
 .currency-container {
@@ -804,14 +814,18 @@ footer span {
   box-shadow: 0 8px 20px rgb(18 59 117 / 8%);
   transition: 0.3s ease;
 }
+
 .card-info {
   position: relative;
 }
 
 .category {
   display: inline-block;
-  width: fit-content;
   position: absolute;
+  width: fit-content;
+}
+
+.category {
   right: 18px;
   bottom: 2px;
 }
@@ -831,13 +845,119 @@ footer span {
   box-shadow: 0 15px 35px rgb(18 59 117 / 12%);
 }
 
-#category-filter .filterpop-buttons {
+#rates .calculator {
+  width: 250px;
+  justify-self: center;
+  grid-column: 1 / 3;
+}
+
+/* Stylings for my neumorphism based  Calculator */
+#calculator {
+  width: min(90%, 420px);
+  padding: 30px;
+  border: 1px solid rgb(255 255 255 / 70%);
+  border-radius: 24px;
+  background: var(--white);
+  box-shadow:
+    10px 10px 25px rgb(38 59 80 / 10%),
+    -10px -10px 25px rgb(255 255 255 / 90%);
+  color: var(--text);
+}
+
+#calculator > div {
+  display: grid;
+  gap: 22px;
+}
+
+#calculator label {
+  display: grid;
+  gap: 10px;
+  color: var(--second-blue);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+#calculator select,
+#calculator input {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 15px;
+  border: 1px solid rgb(223 230 232 / 80%);
+  border-radius: 12px;
+  outline: none;
+  background: var(--white);
+  color: var(--text);
+  font: inherit;
+  box-shadow:
+    inset 4px 4px 8px rgb(38 59 80 / 7%),
+    inset -4px -4px 8px rgb(255 255 255 / 90%);
+  transition: 0.3s ease;
+}
+
+#calculator select:focus,
+#calculator input:focus {
+  border-color: var(--blue);
+  box-shadow:
+    inset 3px 3px 6px rgb(38 59 80 / 5%),
+    0 0 0 3px rgb(23 78 166 / 12%);
+}
+
+#calculator select {
+  cursor: pointer;
+}
+
+#calculator input {
+  accent-color: var(--teal);
+}
+
+#calculator input::placeholder {
+  color: var(--muted);
+}
+
+.calculated-result {
+  min-height: 85px;
+  display: grid;
+  place-items: center;
+  margin-top: -25px;
+  padding: 15px;
+  border-radius: 16px;
+  background: var(--cream);
+  color: var(--teal);
+  font-size: clamp(1.5rem, 5vw, 2rem);
+  font-weight: 700;
+  text-align: center;
+  box-shadow:
+    inset 5px 5px 10px rgb(38 59 80 / 7%),
+    inset -5px -5px 10px rgb(255 255 255 / 90%);
+}
+
+#calculator input[type="number"] {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-top: -80px;
+}
+
+#calculator label:focus-within {
+  color: var(--blue);
+}
+
+#calculator[popover] {
+  margin: auto;
+  max-height: 85vh;
+}
+
+#calculator::backdrop {
+  background: rgb(18 59 117 / 35%);
+  backdrop-filter: blur(5px);
+}
+
+.filterpop-buttons {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 10px;
 }
 
-#category-filter .filterpop-buttons button {
+.filterpop-buttons button {
   padding: 12px;
   border: 1px solid rgb(23 78 166 / 12%);
   border-radius: 12px;

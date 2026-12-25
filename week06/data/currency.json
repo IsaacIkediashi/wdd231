@@ -2,6 +2,7 @@
   {
     "code": "NGN",
     "name": "Nigerian Naira",
+    "country": "Nigeria",
     "flag": "nigeria-flag.webp",
     "symbol": "₦",
     "continent": "Africa"
@@ -9,6 +10,7 @@
   {
     "code": "EUR",
     "name": "Euro",
+    "country": "Eurozone",
     "flag": "europe-flag.webp",
     "symbol": "€",
     "continent": "Europe"
@@ -16,6 +18,7 @@
   {
     "code": "GBP",
     "name": "British Pound",
+    "country": "United Kingdom",
     "flag": "uk-flag.webp",
     "symbol": "£",
     "continent": "Europe"
@@ -23,6 +26,7 @@
   {
     "code": "CAD",
     "name": "Canadian Dollar",
+    "country": "Canada",
     "flag": "canada-flag.webp",
     "symbol": "$",
     "continent": "North America"
@@ -30,6 +34,7 @@
   {
     "code": "JPY",
     "name": "Japanese Yen",
+    "country": "Japan",
     "flag": "japan-flag.webp",
     "symbol": "¥",
     "continent": "Asia"
@@ -37,6 +42,7 @@
   {
     "code": "AUD",
     "name": "Australian Dollar",
+    "country": "Australia",
     "flag": "australia-flag.webp",
     "symbol": "$",
     "continent": "Oceania"
@@ -44,6 +50,7 @@
   {
     "code": "CHF",
     "name": "Swiss Franc",
+    "country": "Switzerland",
     "flag": "switzerland-flag.webp",
     "symbol": "CHF",
     "continent": "Europe"
@@ -51,6 +58,7 @@
   {
     "code": "CNY",
     "name": "Chinese Yuan",
+    "country": "China",
     "flag": "china-flag.webp",
     "symbol": "¥",
     "continent": "Asia"
@@ -58,6 +66,7 @@
   {
     "code": "INR",
     "name": "Indian Rupee",
+    "country": "India",
     "flag": "india-flag.webp",
     "symbol": "₹",
     "continent": "Asia"

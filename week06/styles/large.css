@@ -93,6 +93,13 @@
     gap: 70px;
   }
 
+  #rates .calculator {
+    position: absolute;
+    right: 18px;
+    bottom: 185px;
+    width: 250px;
+  }
+
   .category {
     display: none;
   }
@@ -122,6 +129,7 @@
     display: flex;
     gap: 40px;
     justify-content: space-around;
+    margin: 60px 0px 20px;
   }
 
   #rates button:hover,

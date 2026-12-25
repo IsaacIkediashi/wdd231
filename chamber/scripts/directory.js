@@ -6,9 +6,6 @@ const membersContainer = document.querySelector("#members");
 const gridButton = document.querySelector("#grid-view");
 const listButton = document.querySelector("#list-view");
 
-// HAMBURGER MENU
-
-if (navigation && menu) {
     menu.addEventListener("click", () => {
         const isOpen = menu.getAttribute("aria-expanded") === "true";
 
@@ -32,9 +29,7 @@ if (navigation && menu) {
             menu.setAttribute("aria-label", "Open navigation menu");
         });
     });
-}
 
-// GRID VIEW
 
 gridButton.addEventListener("click", () => {
     membersContainer.classList.remove("directory-list");
@@ -47,7 +42,7 @@ gridButton.addEventListener("click", () => {
     listButton.setAttribute("aria-pressed", "false");
 });
 
-// LIST VIEW
+
 
 listButton.addEventListener("click", () => {
     membersContainer.classList.remove("directory-grid");
@@ -60,7 +55,6 @@ listButton.addEventListener("click", () => {
     gridButton.setAttribute("aria-pressed", "false");
 });
 
-// FOOTER DATE
 
 const currentYear = document.querySelector("#current-year");
 const lastModified = document.querySelector("#lastModified");
@@ -75,8 +69,6 @@ if (lastModified) {
     lastModified.textContent = document.lastModified;
 }
 
-// MEMBERSHIP LEVEL
-
 function getMembership(level) {
     if (level === 3) {
         return "Gold Member";
@@ -89,7 +81,6 @@ function getMembership(level) {
     return "Member";
 }
 
-// DISPLAY MEMBERS
 
 function displayMembers(members) {
     membersContainer.innerHTML = "";
@@ -98,7 +89,6 @@ function displayMembers(members) {
         const card = document.createElement("article");
         card.classList.add("business-card");
 
-        // COMPANY HEADING
 
         const heading = document.createElement("div");
         heading.classList.add("business-heading");
@@ -111,7 +101,6 @@ function displayMembers(members) {
 
         heading.append(name, tagline);
 
-        // COMPANY DETAILS
 
         const details = document.createElement("div");
         details.classList.add("business-details");
@@ -126,7 +115,6 @@ function displayMembers(members) {
         const info = document.createElement("div");
         info.classList.add("business-info");
 
-        // ADDRESS
 
         const address = document.createElement("p");
         const addressLabel = document.createElement("strong");
@@ -134,7 +122,6 @@ function displayMembers(members) {
         addressLabel.textContent = "ADDRESS: ";
         address.append(addressLabel, member.address);
 
-        // PHONE
 
         const phone = document.createElement("p");
         const phoneLabel = document.createElement("strong");
@@ -147,7 +134,6 @@ function displayMembers(members) {
 
         phone.append(phoneLabel, phoneLink);
 
-        // WEBSITE
 
         const website = document.createElement("p");
         const websiteLabel = document.createElement("strong");
@@ -162,7 +148,6 @@ function displayMembers(members) {
 
         website.append(websiteLabel, websiteLink);
 
-        // MEMBERSHIP
 
         const membership = document.createElement("p");
         const membershipLabel = document.createElement("strong");
@@ -183,7 +168,6 @@ function displayMembers(members) {
     });
 }
 
-// FETCH JSON DATA
 
 async function getMembers() {
     try {
@@ -207,21 +191,6 @@ async function getMembers() {
 
         console.error("Directory error:", error);
     }
-}
-
-const themeButton = document.querySelector("#theme-toggle");
-
-if (themeButton) {
-    themeButton.addEventListener("click", () => {
-        document.body.classList.toggle("dark-mode");
-
-        const isDark = document.body.classList.contains("dark-mode");
-
-        themeButton.setAttribute(
-            "aria-label",
-            isDark ? "Switch to light mode" : "Switch to dark mode"
-        );
-    });
 }
 
 getMembers();

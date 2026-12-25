@@ -53,16 +53,22 @@
     font-size: 3rem;
   }
 
-  .hero-content {
+  .hero-content, #promotion {
     gap: 50px;
   }
+  
 
-  .button {
-    bottom: 40px;
+
+  .hero-button {
+    bottom: 60px;
   }
 
   .contact-form form {
     width: 100%;
+  }
+
+  #form-head{
+    margin-top: -60px;
   }
 
   #textarea {
@@ -96,7 +102,7 @@
   #rates .calculator {
     position: absolute;
     right: 18px;
-    bottom: 185px;
+    bottom: 190px;
     width: 250px;
   }
 

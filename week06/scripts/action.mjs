@@ -40,7 +40,7 @@ export const actionContent = {
   `,
 
   "sales pipeline": `
-    <h2>Track Your Sales Pipeline</h2>
+    <h2>Track Your Sales</h2>
     <p>Monitor your sales opportunities from the first
       interaction to the final deal. Get a clear overview
       of your sales progress and identify opportunities

@@ -615,10 +615,8 @@ footer span {
 }
 
 .loader {
-  position: absolute;
-  top: 35%;
-  left: 50%;
-  transform: translate(-50%, -50%);
+  margin: 0 auto;
+  padding-top: 200px;
   display: flex;
   flex-direction: column;
   align-items: center;

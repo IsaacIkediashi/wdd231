@@ -161,7 +161,7 @@ main {
   overflow: hidden;
   border-radius: 14px;
   margin-bottom: 0.5rem;
-  height: clamp(408px, 60vw, 490px);
+  height: clamp(412px, 60vw, 490px);
 }
 
 .hero img {

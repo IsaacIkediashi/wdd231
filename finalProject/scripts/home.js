@@ -40,7 +40,8 @@ localStorage.setItem("visits", numberOfVisits);
 
 const loader = document.querySelector(".page-loader");
 
-window.addEventListener("DOMContentLoaded", () => {
+function load(){
+  window.addEventListener("DOMContentLoaded", () => {
   setTimeout(() => {
     loader.classList.add("hide");
   }, 1500);
@@ -48,6 +49,9 @@ window.addEventListener("DOMContentLoaded", () => {
     visitMessage.showPopover();
   }, 3000);
 });
+}
+
+load();
 
 const actions = document.querySelector(".actions");
 
@@ -64,12 +68,13 @@ cardContainer.addEventListener("click", (e) => {
 });
 
 function displayActionModal(card) {
-  const action = card.querySelector("h3").textContent;
+  const title = card.querySelector("h3").textContent;
+  const action = card.dataset.action.toLowerCase().trim();
 
   actions.innerHTML = `
-  <h1>${action}</h1>
+  <h1>${title}</h1>
   <button id="close-btn" aria-label="Close this Pop up">❌</button>
-  ${actionContent[action.toLowerCase().trim()]}
+  ${actionContent[action]}
   `;
 
   actions.showModal();

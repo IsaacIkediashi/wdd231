@@ -1,55 +1,49 @@
 export const actionContent = {
- contacts: `
-    <h2>Manage Your Contacts</h2>
-    <p>Keep all your customer information organized
-      in one central location.</p>
+  currencies: `
+    <h2>Explore World Currencies</h2>
+    <p>Discover currencies from around the world
+      and access useful currency information.</p>
     <ul>
-      <li>Store customer information.</li>
-      <li>Track customer interactions.</li>
-      <li>Organize and search contacts.</li>
-      <li>Access customer information easily.</li>
+      <li>Browse supported world currencies.</li>
+      <li>View currency names and symbols.</li>
+      <li>Explore available exchange information.</li>
+      <li>Access currency details easily.</li>
     </ul>
   `,
 
-  companies: `
-    <h2>Manage Your Companies</h2>
-    <p>Organize your business accounts and keep company
-      information easily accessible. Connect contacts to
-      their respective organizations and manage your
-      business relationships efficiently.</p>
+  regions: `
+    <h2>Explore Currency Regions</h2>
+    <p>Discover currencies from different parts
+      of the world by exploring their regions.</p>
     <ul>
-      <li>Store company names and business details.</li>
-      <li>Organize contacts by company.</li>
-      <li>Track important account information.</li>
-      <li>Maintain better business relationships.</li>
+      <li>Browse African currencies.</li>
+      <li>Explore European currencies.</li>
+      <li>Discover Asian currencies.</li>
+      <li>View currencies from Oceania.</li>
     </ul>
   `,
 
-  tasks: `
-    <h2>Stay on Top of Your Tasks</h2>
-    <p>Manage your daily activities and never lose track
-      of important responsibilities. Organize your tasks,
-      set priorities, and keep your business activities
-      moving forward.</p>
+  converter: `
+    <h2>Convert Your Currency</h2>
+    <p>Calculate currency conversions using
+      available exchange rate information.</p>
     <ul>
-      <li>Create and manage daily tasks.</li>
-      <li>Set deadlines and priorities.</li>
-      <li>Track completed and pending activities.</li>
-      <li>Stay organized and productive.</li>
+      <li>Select a base currency.</li>
+      <li>Choose a target currency.</li>
+      <li>Enter an amount to convert.</li>
+      <li>View your converted amount.</li>
     </ul>
   `,
 
-  "sales pipeline": `
-    <h2>Track Your Sales</h2>
-    <p>Monitor your sales opportunities from the first
-      interaction to the final deal. Get a clear overview
-      of your sales progress and identify opportunities
-      that need attention.</p>
+  favorites: `
+    <h2>Your Favorite Currencies</h2>
+    <p>Keep your preferred currencies organized
+      and easily accessible.</p>
     <ul>
-      <li>Track leads and potential customers.</li>
-      <li>Monitor deals through different sales stages.</li>
-      <li>View your sales progress.</li>
-      <li>Identify opportunities and close deals.</li>
+      <li>Save your favorite currencies.</li>
+      <li>Remove currencies from favorites.</li>
+      <li>Access frequently used currencies.</li>
+      <li>Manage your saved currencies easily.</li>
     </ul>
   `
 }

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Currency converter</title>
+  <rect x="7" y="8" width="50" height="48" rx="8" fill="#fff"/>
+  <path d="M13 21h38" stroke="#12AE86" stroke-width="3" stroke-linecap="round"/>
+  <path d="M17 15h9M38 15h9" stroke="#12AE86" stroke-width="3" stroke-linecap="round"/>
+  <path d="M15 39h8v11h-8zM28 33h8v17h-8zM41 27h8v23h-8z" fill="#12AE86"/>
+  <path d="m17 29 9-6 8 3 13-10" fill="none" stroke="#12AE86" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m41 16 6 0-1 6" fill="none" stroke="#12AE86" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -40,8 +40,21 @@ localStorage.setItem("visits", numberOfVisits);
 
 const loader = document.querySelector(".page-loader");
 
+const nav = performance.getEntriesByType("navigation")[0];
+const isReload = nav && nav.type === "reload";
+
+const visited = sessionStorage.getItem("visited");
+const fromMySite = document.referrer.startsWith(location.origin);
+
+
+
+const showLoader = isReload || (!visited && !fromMySite);
+
+sessionStorage.setItem("visited", "yes");
 function load(){
-  window.addEventListener("DOMContentLoaded", () => {
+  loader.style.display = "block";
+  if(showLoader){
+    window.addEventListener("DOMContentLoaded", () => {
   setTimeout(() => {
     loader.classList.add("hide");
   }, 1500);
@@ -49,9 +62,15 @@ function load(){
     visitMessage.showPopover();
   }, 3000);
 });
+  }else{
+    loader.style.display = "none";
+  }
+  
 }
 
 load();
+
+
 
 const actions = document.querySelector(".actions");
 

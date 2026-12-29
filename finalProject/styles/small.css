@@ -1054,7 +1054,7 @@ form {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .testimonials div,
+  .currency-card,
   .loader-dots span {
     animation: none;
     opacity: 1;

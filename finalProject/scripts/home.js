@@ -41,7 +41,6 @@ localStorage.setItem("visits", numberOfVisits);
 const loader = document.querySelector(".page-loader");
 
 function load(){
-  if(showLoader){
     window.addEventListener("DOMContentLoaded", () => {
   setTimeout(() => {
     loader.classList.add("hide");
@@ -50,9 +49,6 @@ function load(){
     visitMessage.showPopover();
   }, 3000);
 });
-  }else{
-    loader.style.display = "none";
-  }
   
 }
 

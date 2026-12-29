@@ -171,6 +171,23 @@ main {
   height: 100%;
 }
 
+.hero::after{
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right, 
+    rgba(245, 242, 229, 0.97) 0%,
+    rgba(245, 242, 229, 0.90) 55%,
+    rgba(245, 242, 229, 0.15) 100%
+  );
+}
+
+.hero-content{
+  z-index: 1;
+}
+
+
 #promotion p {
   font-size: 1.2rem;
   color: var(--text);

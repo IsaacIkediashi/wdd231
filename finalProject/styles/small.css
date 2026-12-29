@@ -171,22 +171,21 @@ main {
   height: 100%;
 }
 
-.hero::after{
+.hero::after {
   content: "";
   position: absolute;
   inset: 0;
   background: linear-gradient(
-    to right, 
+    to right,
     rgb(245 242 229 / 97%) 0%,
     rgb(245 242 229 / 90%) 55%,
     rgb(245 242 229 / 15%) 100%
   );
 }
 
-.hero-content{
+.hero-content {
   z-index: 1;
 }
-
 
 #promotion p {
   font-size: 1.2rem;
@@ -524,7 +523,7 @@ input:focus,
 
 #visit-message {
   border: 1px solid rgb(0 35 27 / 25%);
-  box-shadow: 0px 0px 2px  rgb(0 35 27 / 25%);
+  box-shadow: 0px 0px 2px rgb(0 35 27 / 25%);
   border-radius: 20px;
   font-family: "DM sans", sans-serif;
   padding: 2rem;
@@ -1062,14 +1061,21 @@ form {
   }
 
   li a,
-  .hero a,
-  .testimonials div:hover,
+  .hero-button,
+  .company-grid > div,
+  .company-grid > div img,
+  .testimonials div,
+  .testimonials div img,
   input,
   #button,
-  .company-grid > div,
   .page-loader,
   .currency-card,
-  .currency-card img {
+  .currency-card img,
+  #calculator select,
+  #calculator input,
+  #rates button,
+  .fav-btn,
+  .filterpop-buttons button {
     transition: none;
   }
 }

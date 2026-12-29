@@ -41,7 +41,6 @@ localStorage.setItem("visits", numberOfVisits);
 const loader = document.querySelector(".page-loader");
 
 function load(){
-  loader.style.display = "block";
   if(showLoader){
     window.addEventListener("DOMContentLoaded", () => {
   setTimeout(() => {

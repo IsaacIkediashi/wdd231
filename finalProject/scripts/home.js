@@ -40,17 +40,6 @@ localStorage.setItem("visits", numberOfVisits);
 
 const loader = document.querySelector(".page-loader");
 
-const nav = performance.getEntriesByType("navigation")[0];
-const isReload = nav && nav.type === "reload";
-
-const visited = sessionStorage.getItem("visited");
-const fromMySite = document.referrer.startsWith(location.origin);
-
-
-
-const showLoader = isReload || (!visited && !fromMySite);
-
-sessionStorage.setItem("visited", "yes");
 function load(){
   loader.style.display = "block";
   if(showLoader){

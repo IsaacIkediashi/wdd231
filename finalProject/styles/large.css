@@ -65,7 +65,7 @@
 
   .hero-content,
   #promotion {
-    gap: 20px;
+    gap: 45px;
   }
   
   .hero::after {

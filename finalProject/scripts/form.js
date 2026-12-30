@@ -16,6 +16,8 @@ const secondHelp = document.querySelector("#lname-help");
 const emailHelp = document.querySelector("#email-help");
 const telHelp = document.querySelector("#tel-help");
 
+const timeStamp = document.querySelector("#timestamp");
+
 firstName.addEventListener("input", () => {
   const hasSpace = firstName.value.split("").some((char) => char.trim() === "");
   let fTitle = firstName.title;
@@ -79,6 +81,8 @@ telephone.addEventListener("input", () => {
     telHelp.classList.add("invalid");
   }
 });
+
+timeStamp.value = new Date().toISOString();
 
 form.addEventListener("submit", (e) => {
   inputs.forEach((input) => {
